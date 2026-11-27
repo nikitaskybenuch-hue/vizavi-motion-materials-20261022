@@ -86,10 +86,12 @@ if __name__ == "__main__":
     else:
         from multiprocessing import Pool
         total = int(TOTAL * FPS2); K = 24
+        only = [int(x) for x in os.environ["ONLY"].split(",")] if os.environ.get("ONLY") else None
         edges = [round(total * k / K) for k in range(K + 1)]
         jobs = [(edges[k], edges[k + 1], f"{out}/chunk_{k:02d}.mp4") for k in range(K)]
+        run = [j for k, j in enumerate(jobs) if only is None or k in only]
         with Pool(4) as p:
-            for r in p.imap(render_range, jobs):
+            for r in p.imap(render_range, run):
                 print("done", r, flush=True)
         with open(f"{out}/list.txt", "w") as f:
             for j in jobs: f.write(f"file '{j[2]}'\n")

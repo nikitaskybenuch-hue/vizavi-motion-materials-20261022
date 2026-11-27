@@ -68,15 +68,19 @@ def accent_for(t):
 
 def captions(c, t):
     """TikTok-style: big bold white text with outline, upper-middle of the frame (clear of the bottom UI)."""
+    starts = [x["t0"] for x in VO if x["cap"]]
     for v in VO:
         if not v["cap"]:
             continue
         t0, t1 = v["t0"], v["t0"] + v["dur"] + .1
-        if t < t0 - .05 or t > t1 + .45:
+        nxt = min([s for s in starts if s > t0 + .01] + [1e9])
+        t1 = min(t1, nxt - .1)              # never overlap the next caption
+        fade = clamp(nxt - t1 - .02, .1, .35)
+        if t < t0 - .05 or t > t1 + fade + .05:
             continue
         lines = wrap(v["cap"], 21)
         ac = accent_for(t0)
-        env = smooth(t0 - .05, t0 + .25, t) * (1 - smooth(t1, t1 + .4, t))
+        env = smooth(t0 - .05, t0 + .25, t) * (1 - smooth(t1, t1 + fade, t))
         vgrad(c, 300, 840, [(0, (0, 0, 0), 0), (.3, (0, 0, 0), .42 * env), (.75, (0, 0, 0), .42 * env), (1, (0, 0, 0), 0)])
         for k, ln in enumerate(lines):
             segs = []
@@ -86,7 +90,7 @@ def captions(c, t):
                 if wi < len(ln) - 1:
                     segs.append((" ", WARM))
             kinetic(c, segs, CX, 500 + k * 88, 68, t, t0 + k * .12, t1, "InterDisplay-Bold",
-                    stagger=.016, rise=20, fade_out=.35, force=True, outline=12)
+                    stagger=.016, rise=20, fade_out=fade, force=True, outline=12)
 
 def chips(c, t):
     for (a, b, idx, name, colr) in CHIPS:
@@ -110,10 +114,10 @@ def badge(c, t):
         text(c, "1 IN 15", 984, 268, 42 * clamp(pop, .2, 1.1), WARM, a, "InterDisplay-Medium", 3, "r")
 
 def stat(c, t, a, b, val, fm, big, desc, colr, y, size):
-    if t < a or t > b + .5:
+    if t < a or t > b:
         return
     p = ease_out_cubic((t - a) / .6)
-    out = 1 - smooth(b - .3, b + .4, t)
+    out = 1 - smooth(b - .35, b, t)
     al = p * out
     if val is not None:
         s = fm(val * ease_out_expo((t - a) / 1.0))
