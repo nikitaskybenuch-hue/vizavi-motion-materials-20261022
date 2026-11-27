@@ -89,7 +89,7 @@ def hook(c, t):
     if t > 4.3:
         lp = ease_out_cubic((t - 4.3) / .5)
         fly = ease_io((t - 6.1) / .8)
-        cx_, cy_ = lerp(CX, 828, fly), lerp(560, 150, fly)
+        cx_, cy_ = lerp(CX, 828, fly), lerp(765, 235, fly)
         s = lerp(1.0, .30, fly)
         fo = 1 - smooth(6.7, 7.0, t)
         a = lp * fo

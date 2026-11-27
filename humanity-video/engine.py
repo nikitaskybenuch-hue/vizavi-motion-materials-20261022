@@ -230,7 +230,7 @@ def text(c, s, x, y, size, color=WARM, a=1.0, face_name="InterDisplay-Light", tr
         cx_ += f.measureText(ch) + tracking
 
 def kinetic(c, segs, x, y, size, t, t_in, t_out, face_name="InterDisplay-Light",
-            tracking=0.0, stagger=0.028, rise=22, fade_out=0.5, a=1.0, add=False, align="c", force=False):
+            tracking=0.0, stagger=0.028, rise=22, fade_out=0.5, a=1.0, add=False, align="c", force=False, outline=0):
     """Per-character staggered reveal. segs = [(string, color), ...]."""
     if NO_TEXT and not force:
         return
@@ -248,6 +248,9 @@ def kinetic(c, segs, x, y, size, t, t_in, t_out, face_name="InterDisplay-Light",
         pr = ease_out_cubic((t - ti) / 0.55)
         al = pr * outp * a
         if al > 0.005 and ch != " ":
+            if outline:
+                po = paint((0, 0, 0), al * .9, w=outline)
+                c.drawString(ch, cx_, y + (1 - pr) * rise, f, po)
             p = paint(cc, al, add=add)
             c.drawString(ch, cx_, y + (1 - pr) * rise, f, p)
         cx_ += f.measureText(ch) + tracking
@@ -278,7 +281,7 @@ class Post:
         g = rng(7)
         self.noise = []
         for k in range(6):
-            n = g.normal(2.6, 2.2, (H, W)).clip(0, 9).astype(np.uint8)
+            n = g.normal(1.7, 1.5, (H, W)).clip(0, 6).astype(np.uint8)
             rgba = np.stack([n, n, n, np.full_like(n, 255)], -1)
             self.noise.append(skia.Image.fromarray(rgba, skia.ColorType.kBGRA_8888_ColorType))
         self.lin = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)

@@ -15,13 +15,13 @@ CHIPS = [(7.6, 17.6, "01", "FIRE  ·  50,000+ YEARS AGO", AMBER), (18.5, 30.6, "
 
 # stat cards: (t_in, t_out, value or None, formatter, big-text, descriptor, colour, y, size)
 STATS = [
-    (14.4, 18.0, 50000, lambda v: fmt_int(v) + "+", "YEARS  ·  OLDEST KNOWN CAVE PAINTINGS", AMBER, 1500, 118),
-    (25.0, 28.5, 5000, lambda v: fmt_int(v), "YEARS AGO  ·  WRITING IS INVENTED", GOLD, 1500, 118),
-    (37.3, 40.4, 12, lambda v: f"{int(round(v))} SEC", "FIRST POWERED FLIGHT  ·  1903", GOLD, 1500, 118),
-    (40.5, 43.5, 66, lambda v: f"{int(round(v))} YEARS", "FROM FIRST FLIGHT TO THE MOON  ·  1969", GOLD, 1500, 118),
-    (43.8, 46.4, 57, lambda v: f"{int(round(v))}%", "OF HUMANITY NOW LIVES IN CITIES", GOLD, 1500, 118),
-    (49.2, 52.2, 5, lambda v: f"{v:.0f}+ BILLION", "PEOPLE ARE ONLINE", CYAN, 1500, 118),
-    (62.8, 67.6, 96, lambda v: f"{int(round(v))}%", "OF ALL MAMMALS, BY WEIGHT:  HUMANS + LIVESTOCK", WARM, 1500, 118),
+    (14.4, 18.0, 50000, lambda v: fmt_int(v) + "+", "YEARS  ·  OLDEST KNOWN CAVE PAINTINGS", AMBER, 1240, 118),
+    (25.0, 28.5, 5000, lambda v: fmt_int(v), "YEARS AGO  ·  WRITING IS INVENTED", GOLD, 1240, 118),
+    (37.3, 40.4, 12, lambda v: f"{int(round(v))} SEC", "FIRST POWERED FLIGHT  ·  1903", GOLD, 1240, 118),
+    (40.5, 43.5, 66, lambda v: f"{int(round(v))} YEARS", "FROM FIRST FLIGHT TO THE MOON  ·  1969", GOLD, 1240, 118),
+    (43.8, 46.4, 57, lambda v: f"{int(round(v))}%", "OF HUMANITY NOW LIVES IN CITIES", GOLD, 1240, 118),
+    (49.2, 52.2, 5, lambda v: f"{v:.0f}+ BILLION", "PEOPLE ARE ONLINE", CYAN, 1240, 118),
+    (62.8, 67.6, 96, lambda v: f"{int(round(v))}%", "OF ALL MAMMALS, BY WEIGHT:  HUMANS + LIVESTOCK", WARM, 1240, 118),
     (72.6, 76.4, 117, lambda v: f"{int(round(v))} BILLION", "HUMANS HAVE EVER LIVED  (ESTIMATE)", WARM, 620, 120),
     (76.6, 79.2, 8, lambda v: f"{v:.0f} BILLION", "ALIVE RIGHT NOW", AMBER, 620, 120),
     (79.4, 82.4, None, None, "1 IN 15", "OF EVERYONE WHO EVER LIVED IS ALIVE TODAY", AMBER, 640, 190),
@@ -67,15 +67,17 @@ def accent_for(t):
     return AMBER
 
 def captions(c, t):
+    """TikTok-style: big bold white text with outline, upper-middle of the frame (clear of the bottom UI)."""
     for v in VO:
         if not v["cap"]:
             continue
         t0, t1 = v["t0"], v["t0"] + v["dur"] + .1
-        if t < t0 - .02 or t > t1 + .4:
+        if t < t0 - .05 or t > t1 + .45:
             continue
-        lines = wrap(v["cap"])
+        lines = wrap(v["cap"], 21)
         ac = accent_for(t0)
-        base = 1840 - (len(lines) - 1) * 72
+        env = smooth(t0 - .05, t0 + .25, t) * (1 - smooth(t1, t1 + .4, t))
+        vgrad(c, 300, 840, [(0, (0, 0, 0), 0), (.3, (0, 0, 0), .42 * env), (.75, (0, 0, 0), .42 * env), (1, (0, 0, 0), 0)])
         for k, ln in enumerate(lines):
             segs = []
             for wi, word in enumerate(ln):
@@ -83,12 +85,12 @@ def captions(c, t):
                     segs.append((txt, ac if a else WARM))
                 if wi < len(ln) - 1:
                     segs.append((" ", WARM))
-            kinetic(c, segs, CX, base + k * 72, 56, t, t0 + k * .12, t1, "InterDisplay-Medium",
-                    stagger=.016, rise=18, fade_out=.35, force=True)
+            kinetic(c, segs, CX, 500 + k * 88, 68, t, t0 + k * .12, t1, "InterDisplay-Bold",
+                    stagger=.016, rise=20, fade_out=.35, force=True, outline=12)
 
 def chips(c, t):
     for (a, b, idx, name, colr) in CHIPS:
-        label(c, idx, name, t, a, b, colr, force=True)
+        label(c, idx, name, t, a, b, colr, 215, force=True)
 
 def badge(c, t):
     if t < 6.8:
@@ -96,16 +98,16 @@ def badge(c, t):
     a_in = smooth(6.8, 7.5, t)
     if t < REVEAL_T:
         a = a_in
-        text(c, "THE NUMBER", 984, 150, 21, AMBER, a, "mono", 5, "r")
-        text(c, scramble(t, 5, 5, 12), 984, 196, 38, WARM, a * .9, "InterDisplay-Light", 5, "r")
-        padlock(c, 984 - text_width(scramble(t, 5, 5, 12), "InterDisplay-Light", 38, 5) - 34, 170, .9, AMBER, a)
+        text(c, "THE NUMBER", 984, 215, 22, AMBER, a, "mono", 5, "r")
+        text(c, scramble(t, 5, 5, 12), 984, 262, 40, WARM, a * .9, "InterDisplay-Light", 5, "r")
+        padlock(c, 984 - text_width(scramble(t, 5, 5, 12), "InterDisplay-Light", 38, 5) - 34, 236, .9, AMBER, a)
     else:
         u = t - REVEAL_T
         a = 1 - smooth(4.2, 5.0, u)
         pop = ease_out_back(u / .35)
-        glow(c, 900, 175, 170 * (1 - clamp(u / 1.6) * .5), AMBER, .8 * (1 - smooth(.3, 1.6, u)), core=.6)
-        text(c, "THE NUMBER  ·  UNLOCKED", 984, 150, 21, AMBER, a, "mono", 5, "r")
-        text(c, "1 IN 15", 984, 200, 40 * clamp(pop, .2, 1.1), WARM, a, "InterDisplay-Medium", 3, "r")
+        glow(c, 900, 240, 170 * (1 - clamp(u / 1.6) * .5), AMBER, .8 * (1 - smooth(.3, 1.6, u)), core=.6)
+        text(c, "THE NUMBER  ·  UNLOCKED", 984, 215, 22, AMBER, a, "mono", 5, "r")
+        text(c, "1 IN 15", 984, 268, 42 * clamp(pop, .2, 1.1), WARM, a, "InterDisplay-Medium", 3, "r")
 
 def stat(c, t, a, b, val, fm, big, desc, colr, y, size):
     if t < a or t > b + .5:
@@ -127,7 +129,7 @@ def stat(c, t, a, b, val, fm, big, desc, colr, y, size):
     c.restore()
     w = 180 * p
     line(c, CX - w, y + 34, CX + w, y + 34, colr, .7 * al, 2, add=True)
-    text(c, desc, CX, y + 78, 24, WARM, al, "mono", 4)
+    text(c, desc, CX, y + 82, 28, WARM, al, "mono", 3)
 
 def cta(c, t):
     if t < CTA_T0 or t > CTA_T1 + .2:
@@ -143,7 +145,7 @@ def cta(c, t):
         if p <= 0:
             continue
         x0 = 130 + (i % 2) * 420
-        y0 = 1290 + (i // 2) * 130
+        y0 = 1250 + (i // 2) * 125
         w, h = (380 if i != 3 else 400), 96
         sc = clamp(p, 0, 1.08)
         c.save(); c.translate(x0 + w / 2, y0 + h / 2); c.scale(sc, sc)
@@ -155,8 +157,8 @@ def cta(c, t):
         text(c, name, -w / 2 + 100, 12, 30, WARM, fo, "InterDisplay-Medium", 2, "l")
         c.restore()
     k = smooth(87.6, 88.2, t) * fo
-    text(c, "TYPE YOUR LETTER IN THE COMMENTS", CX, 1565, 30, AMBER, k, "mono", 3)
-    text(c, "FOLLOW FOR MORE  ·  SHARE IF YOU FELT IT", CX, 1618, 25, WARM, k * .85, "mono", 3)
+    text(c, "TYPE YOUR LETTER IN THE COMMENTS", CX, 1465, 30, AMBER, k, "mono", 3)
+    text(c, "FOLLOW FOR MORE  ·  SHARE IF YOU FELT IT", CX, 1520, 25, WARM, k * .85, "mono", 3)
 
 def A_blur(colr, a):
     from scenes_a import blur_paint
@@ -164,13 +166,9 @@ def A_blur(colr, a):
 
 def overlay(c, t):
     # legibility scrims
-    vgrad(c, 1500, H, [(0, (0, 0, 0), 0), (.55, (0, 0, 0), .5), (1, (0, 0, 0), .7)])
     vgrad(c, 0, 280, [(0, (0, 0, 0), .45), (1, (0, 0, 0), 0)])
     if t > 7.0:
         chips(c, t)
-        # progress bar
-        pw = (W - 160) * clamp(t / 90)
-        line(c, 80, 1892, 80 + pw, 1892, AMBER, .8 * (1 - smooth(89.3, 89.8, t)), 4, add=True)
     badge(c, t)
     for s in STATS:
         if len(s) == 8:

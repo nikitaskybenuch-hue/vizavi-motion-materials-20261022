@@ -60,7 +60,10 @@ def render_range(args):
     a, b, path = args
     post = Post()
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS2),
-           "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-pix_fmt", "yuv420p", "-g", "60", path]
+           "-i", "-", "-vf", "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p",
+           "-c:v", "libx264", "-preset", "slower", "-crf", "15", "-profile:v", "high", "-level", "4.2",
+           "-maxrate", "32M", "-bufsize", "64M", "-g", "120", "-bf", "3",
+           "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", path]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     t0 = time.time()
     for n in range(a, b):
