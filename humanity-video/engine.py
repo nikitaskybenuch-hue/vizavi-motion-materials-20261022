@@ -188,6 +188,7 @@ class layer:
         self.c.restore()
 
 # ---------------------------------------------------------------- text
+NO_TEXT = False   # when True, kinetic()/label() are skipped unless force=True
 _FD = "/usr/share/fonts/opentype/inter/"
 _TF = {}
 def face(name):
@@ -229,8 +230,10 @@ def text(c, s, x, y, size, color=WARM, a=1.0, face_name="InterDisplay-Light", tr
         cx_ += f.measureText(ch) + tracking
 
 def kinetic(c, segs, x, y, size, t, t_in, t_out, face_name="InterDisplay-Light",
-            tracking=0.0, stagger=0.028, rise=22, fade_out=0.5, a=1.0, add=False, align="c"):
+            tracking=0.0, stagger=0.028, rise=22, fade_out=0.5, a=1.0, add=False, align="c", force=False):
     """Per-character staggered reveal. segs = [(string, color), ...]."""
+    if NO_TEXT and not force:
+        return
     if t < t_in - 0.01 or t > t_out + fade_out:
         return
     chars = [(ch, cc) for s, cc in segs for ch in s]
@@ -249,7 +252,9 @@ def kinetic(c, segs, x, y, size, t, t_in, t_out, face_name="InterDisplay-Light",
             c.drawString(ch, cx_, y + (1 - pr) * rise, f, p)
         cx_ += f.measureText(ch) + tracking
 
-def label(c, idx, name, t, t_in, t_out, color=AMBER, y=150):
+def label(c, idx, name, t, t_in, t_out, color=AMBER, y=150, force=False):
+    if NO_TEXT and not force:
+        return
     """Chapter tag: '01  ———  ORIGINS' in tracked mono, with a drawing rule."""
     if t < t_in or t > t_out + 0.6:
         return

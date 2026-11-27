@@ -111,7 +111,7 @@ def draw_eye(c, z=1.0, build=1.0, a=1.0, t=0.0, spin=0.0):
     glow(c, CX, CY, pr * .75, GOLD, a * .9, core=.7)
     glow(c, CX, CY, max(pr * .28, 9), (255, 255, 255), a, core=1)
 
-def scene1(c, t):
+def scene1(c, t, title=True):
     layers, stars, streaks = _cosmos()
     z = hook_zoom(t)
     zn = hook_zoom(t + 0.02)
@@ -149,7 +149,7 @@ def scene1(c, t):
                 dot(c, x, y, rs * .8, WARM, la)
     draw_eye(c, z, 1.0, 1.0, t, spin=t * 0.0)
     # title slam
-    if t > 0.8:
+    if title and t > 0.8:
         kinetic(c, [("HUMANITY", WARM)], CX, 1250, 118, t, .85, 1.75, "InterDisplay-ExtraLight",
                 tracking=26, stagger=.045, rise=40, fade_out=.3, add=False)
         a2 = smooth(1.15, 1.35, t) * (1 - smooth(1.75, 2.05, t))
