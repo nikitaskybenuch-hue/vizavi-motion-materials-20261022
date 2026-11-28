@@ -1,5 +1,5 @@
 WORLD IN 90 — Episode 1: D-Day: The Day That Changed Europe
-Narrator: Adrian - Cinematic History Storyteller (ElevenLabs, eleven_v4)
+Narration: WORLD IN 90 house narrator · provider elevenlabs · Adrian - Cinematic History Storyteller (deep, calm American male) (eleven_multilingual_v2)
 Facts verified through: 2026-11-28
 Timing: estimated (tempo x1.051)
 
