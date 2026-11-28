@@ -17,7 +17,7 @@ const silent = path.join(dir, "build", "silent.mp4");
 let last = -1;
 await renderMedia({
   composition, serveUrl, codec: "h264", outputLocation: silent, browserExecutable, chromiumOptions: chromeOptions,
-  concurrency: conc, muted: true, crf: 18, pixelFormat: "yuv420p",
+  concurrency: conc, timeoutInMilliseconds: 240000, muted: true, crf: 18, pixelFormat: "yuv420p",
   onProgress: ({ progress }: { progress: number }) => { const p = Math.floor(progress * 100); if (p % 5 === 0 && p !== last) { last = p; console.log(`render ${p}%`); } },
 } as any);
 const mix = path.join(dir, "audio", "mix.wav");
