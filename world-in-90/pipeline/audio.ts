@@ -20,15 +20,23 @@ const clips = ep.narration.map((n: any) => ({ id: n.id, file: clipFor(n.id) }));
 const haveAll = clips.every((c: any) => c.file);
 
 if (haveAll) {
-  // trim leading/trailing silence so timing is tight, then measure
-  const measured: Record<string, number> = {};
+  // Trim each clip to its speech. With provider word timestamps the cut is exact and the per-word times
+  // are stored (relative to the trimmed clip) for frame-accurate subtitles; otherwise silence-trim + proportional timing.
+  const measured: Record<string, number> = {}; const words: Record<string, any[]> = {};
   fs.mkdirSync(path.join(audioDir, "trimmed"), { recursive: true });
   for (const c of clips) {
     const out = path.join(audioDir, "trimmed", `${c.id}.wav`);
-    sh("ffmpeg", ["-y", "-i", c.file, "-af", "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse", "-ar", "44100", "-ac", "1", out]);
-    measured[c.id] = probe(out);
+    const wf = path.join(rawDir, `${c.id}.words.json`);
+    if (fs.existsSync(wf)) {
+      const w = JSON.parse(fs.readFileSync(wf, "utf8")); const lead = Math.max(0, w[0].start - 0.04); const end = w[w.length - 1].end + 0.12;
+      sh("ffmpeg", ["-y", "-i", c.file, "-ss", String(lead), "-t", String(end - lead), "-ar", "44100", "-ac", "1", out]);
+      measured[c.id] = probe(out); words[c.id] = w.map((x: any) => ({ w: x.w, start: Math.max(0, x.start - lead), end: x.end - lead }));
+    } else {
+      sh("ffmpeg", ["-y", "-i", c.file, "-af", "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse", "-ar", "44100", "-ac", "1", out]);
+      measured[c.id] = probe(out);
+    }
   }
-  fs.writeFileSync(path.join(audioDir, "timings.json"), JSON.stringify({ clips: measured, narrationFile: "narration.wav" }, null, 1));
+  fs.writeFileSync(path.join(audioDir, "timings.json"), JSON.stringify({ clips: measured, words, narrationFile: "narration.wav" }, null, 1));
 } else {
   console.warn(`⚠ narration clips missing (${clips.filter((c: any) => !c.file).map((c: any) => c.id).join(", ")}) — building a MUSIC + SFX ONLY preview mix`);
   const tp = path.join(audioDir, "timings.json");

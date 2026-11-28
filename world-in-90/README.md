@@ -32,6 +32,20 @@ npm run qc -- d-day                  # final quality check
 | 10 | Rendering | `pipeline/render.ts` |
 | 11 | Final QC | `pipeline/qc.ts` → `qc-report.md` |
 
+## Narration (configurable TTS)
+
+House voice direction lives in `config/narration.json` (deep, calm, warm, neutral-American documentary narrator; no trailer voice; same settings every episode). Providers: `elevenlabs` (default), `openai`, `local-files` (pre-recorded clips) — switch with `provider` in the config or `NARRATION_PROVIDER`. Add a provider = one file in `pipeline/tts/` + one line in `pipeline/tts/index.ts`.
+
+**Credentials are environment variables only** (`ELEVENLABS_API_KEY`, `OPENAI_API_KEY`). Copy `.env.example` to `.env` (git-ignored) or export them. `npm run check:secrets` scans for leaked keys before you commit.
+
+```
+npm run narrate:test -- d-day   # 1. ~15 s voice test: pace, silence, loudness, pauses, projected episode length (gate)
+npm run narrate -- d-day        # 2. all segments; cached, never re-generates unchanged lines; needs a passing test
+npm run audio -- d-day          # 3. trims clips by word timestamps, music/SFX, sidechain ducking, -14 LUFS
+npm run build:episode -- d-day  # 4. timeline + subtitles.srt from the real word timings
+```
+Subtitles: with a provider that returns word timestamps (ElevenLabs `with-timestamps`) captions and `subtitles.srt` follow the real speech; otherwise timing is proportional within each measured clip. Dates and numbers are written out in the spoken `text` ("June sixth, nineteen forty-four") while `display` keeps the on-screen form. Listen to the test clip — the numeric checks cannot judge tone.
+
 ## New episode
 1. `npm run new -- my-slug "My Title"` (copies `episodes/template`, registers it).
 2. Fill `episode.json`: research (sources + fact log), script segments, and one scene per segment — pick a scene `component` and set its `props` (coordinates, markers, arrows, timelines, stats). All D-Day specifics live in JSON; the scene library is generic.

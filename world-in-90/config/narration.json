@@ -1,0 +1,40 @@
+{
+  "provider": "elevenlabs",
+  "style": {
+    "name": "WORLD IN 90 house narrator",
+    "summary": "Mature, deep, warm and clear neutral-American documentary narrator. Calm, serious, unhurried delivery with natural pauses; clear emphasis on dates and key facts; never a trailer voice.",
+    "direction": [
+      "Mature-sounding documentary narrator; neutral American English accent.",
+      "Deep, warm, clear tone. Calm and serious; no exaggerated trailer-style drama.",
+      "Natural pauses at sentence ends; slightly slower on dates, numbers and names.",
+      "Emphasise important historical dates and facts through phrasing, not volume.",
+      "Same voice, settings and pace for every episode (consistency over variety)."
+    ],
+    "targets": { "wordsPerSecond": { "min": 1.9, "max": 2.5 }, "loudnessLUFS": { "min": -26, "max": -14 }, "maxLeadSilenceSec": 0.6 }
+  },
+  "providers": {
+    "elevenlabs": {
+      "apiKeyEnv": "ELEVENLABS_API_KEY",
+      "voiceId": "eQ3CIG9xw3bKocVQVkg2",
+      "voiceName": "Adrian - Cinematic History Storyteller (deep, calm American male)",
+      "model": "eleven_multilingual_v2",
+      "outputFormat": "mp3_44100_128",
+      "wordTimestamps": true,
+      "continuity": true,
+      "seed": 1944,
+      "voiceSettings": { "stability": 0.62, "similarity_boost": 0.8, "style": 0.12, "use_speaker_boost": true, "speed": 0.96 }
+    },
+    "openai": {
+      "apiKeyEnv": "OPENAI_API_KEY",
+      "model": "gpt-4o-mini-tts",
+      "voice": "onyx",
+      "wordTimestamps": false,
+      "instructions": "Deep, warm, mature American documentary narrator. Calm, serious, unhurried. Natural pauses between sentences. Slow slightly and emphasise dates and key facts. Never dramatic or trailer-like."
+    },
+    "local-files": {
+      "dir": "episodes/{slug}/audio/recorded",
+      "wordTimestamps": false,
+      "note": "Use pre-recorded clips (human narrator or any other TTS): <segmentId>.mp3|wav in the folder."
+    }
+  }
+}

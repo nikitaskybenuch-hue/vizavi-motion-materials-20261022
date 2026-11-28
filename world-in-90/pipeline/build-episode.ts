@@ -45,11 +45,18 @@ const segments = placed.map((n: any) => {
   const totalChars = ws.reduce((a: number, w: string) => a + w.length + 1, 0);
   let c = 0;
   const speak0 = startSec + 0.08, speak1 = endSec - 0.12;
-  const words = ws.map((w: string) => {
-    const a = speak0 + ((speak1 - speak0) * c) / totalChars;
-    c += w.length + 1;
-    return { w, start: a, end: speak0 + ((speak1 - speak0) * c) / totalChars };
-  });
+  const spoken: any[] | undefined = timings?.words?.[n.id];
+  const words = spoken?.length
+    ? // real provider word timestamps: map display words onto spoken words (numbers/dates differ in word count)
+      ws.map((w: string, j: number) => {
+        const i0 = Math.floor((j * spoken.length) / ws.length), i1 = Math.max(i0, Math.ceil(((j + 1) * spoken.length) / ws.length) - 1);
+        return { w, start: startSec + spoken[i0].start / tempo, end: startSec + spoken[i1].end / tempo };
+      })
+    : ws.map((w: string) => {
+        const a = speak0 + ((speak1 - speak0) * c) / totalChars;
+        c += w.length + 1;
+        return { w, start: a, end: speak0 + ((speak1 - speak0) * c) / totalChars };
+      });
   return { id: n.id, text: n.text, display: disp, startSec, endSec, words };
 });
 
@@ -103,6 +110,7 @@ const ts = (x: number) => { const ms = Math.round(x * 1000); const h = String(Ma
 // SRT: two-line cues of ~ 2 chunks for readability
 const srt = captions.map((c, i) => `${i + 1}\n${ts(c.start)} --> ${ts(c.end)}\n${c.text}\n`).join("\n");
 fs.writeFileSync(path.join(out, "subtitles.srt"), srt);
-const script = [`${ep.meta.series} — Episode ${ep.meta.episodeNumber}: ${ep.meta.title}`, `Narrator: ${ep.meta.voice.voiceName} (${ep.meta.voice.provider}, ${ep.meta.voice.model})`, `Facts verified through: ${ep.meta.verifiedThrough}`, `Timing: ${timingSource}${tempo > 1 ? ` (tempo x${tempo.toFixed(3)})` : ""}`, "", ...segments.map((s: any) => `[${s.startSec.toFixed(1)}s – ${s.endSec.toFixed(1)}s] (${s.id})\n${s.display}\n`)].join("\n");
+const nc = JSON.parse(fs.readFileSync(path.resolve("config/narration.json"), "utf8")); const np = nc.providers[process.env.NARRATION_PROVIDER ?? nc.provider];
+const script = [`${ep.meta.series} — Episode ${ep.meta.episodeNumber}: ${ep.meta.title}`, `Narration: ${nc.style.name} · provider ${process.env.NARRATION_PROVIDER ?? nc.provider} · ${np.voiceName ?? np.voice ?? "recorded"} (${np.model ?? "n/a"})`, `Facts verified through: ${ep.meta.verifiedThrough}`, `Timing: ${timingSource}${timings?.words ? " (provider word timestamps)" : ""}${tempo > 1 ? ` (tempo x${tempo.toFixed(3)})` : ""}`, "", ...segments.map((s: any) => `[${s.startSec.toFixed(1)}s – ${s.endSec.toFixed(1)}s] (${s.id})\n${s.display}\n`)].join("\n");
 fs.writeFileSync(path.join(out, "narration-script.txt"), script);
 console.log(`✓ ${slug}: ${segments.length} segments, ${scenes.length} scenes, ${captions.length} caption cues, timing=${timingSource}, tempo=${tempo.toFixed(3)}, narration ends ${segments.at(-1).endSec.toFixed(1)}s`);
