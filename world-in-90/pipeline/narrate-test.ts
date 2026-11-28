@@ -8,7 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { getProvider, sha } from "./tts";
-process.on("unhandledRejection", (e: any) => { console.error("✗ " + (e?.message ?? e)); process.exit(1); });
+for (const ev of ["unhandledRejection", "uncaughtException"]) process.on(ev, (e: any) => { console.error("✗ " + (e?.message ?? e)); process.exit(1); });
 import { analyzeAudio } from "./tts/analyze";
 
 const slug = process.argv[2] ?? "d-day";
