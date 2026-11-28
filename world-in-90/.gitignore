@@ -1,0 +1,5 @@
+node_modules
+public-root
+episodes/*/build/silent.mp4
+episodes/*/audio/*.wav
+episodes/*/audio/trimmed

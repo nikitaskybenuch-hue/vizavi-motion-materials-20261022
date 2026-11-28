@@ -1,0 +1,807 @@
+{
+  "meta": {
+    "id": "ep001-d-day",
+    "slug": "d-day",
+    "series": "WORLD IN 90",
+    "episodeNumber": 1,
+    "title": "D-Day: The Longest Day",
+    "topic": "Allied landings in Normandy, 6 June 1944 (Operation Overlord / Operation Neptune)",
+    "category": "World wars",
+    "language": "en",
+    "durationSec": 90,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "verifiedThrough": "2026-11-28",
+    "ongoingConflict": false,
+    "editorialNote": "Historical event; no ongoing-conflict disclaimer required. Facts last checked on the verification date above.",
+    "voice": {
+      "provider": "ElevenLabs",
+      "voiceName": "Adrian - Cinematic History Storyteller",
+      "voiceId": "eQ3CIG9xw3bKocVQVkg2",
+      "model": "eleven_v4"
+    }
+  },
+  "narration": [
+    {
+      "id": "s01",
+      "text": "June sixth, nineteen forty-four. Before dawn, the largest amphibious invasion in history begins on the coast of Normandy.",
+      "display": "June 6th, 1944. Before dawn, the largest amphibious invasion in history begins on the coast of Normandy.",
+      "facts": [
+        "f-date",
+        "f-largest"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": "For four years, Germany had occupied Western Europe. Operation Overlord aimed to break its hold.",
+      "facts": [
+        "f-occupation",
+        "f-overlord"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": "Operation Fortitude, a deception campaign, pointed Germany toward Calais. The real target was Normandy.",
+      "facts": [
+        "f-fortitude"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": "Storms delayed the landing by a day. Then a forecast promised a break, and Eisenhower gave the order.",
+      "facts": [
+        "f-weather"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": "In the night, some thirteen thousand paratroopers dropped behind enemy lines.",
+      "facts": [
+        "f-airborne"
+      ]
+    },
+    {
+      "id": "s06",
+      "text": "At dawn, five beaches: Utah, Omaha, Gold, Juno and Sword. Over one hundred fifty thousand troops landed that day.",
+      "facts": [
+        "f-beaches",
+        "f-troops"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": "Omaha was the hardest. Heavy fire pinned troops down, but by evening they held a foothold.",
+      "facts": [
+        "f-omaha"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": "Behind the numbers were young soldiers, and French families caught in the war.",
+      "facts": [
+        "f-civilians"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": "Over four thousand Allied dead are confirmed. German losses are estimated at four to nine thousand.",
+      "facts": [
+        "f-allied-dead",
+        "f-german-losses"
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Paris was liberated on August twenty-fifth. Within a year, the war in Europe was over.",
+      "facts": [
+        "f-paris",
+        "f-ve"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "segment": "s01",
+      "component": "GlobeFocus",
+      "props": {
+        "kicker": "WORLD IN 90 · EPISODE 1",
+        "title": "D-DAY",
+        "subtitle": "6 JUNE 1944",
+        "focus": {
+          "lat": 49.4,
+          "lon": -0.9
+        },
+        "startLon": 70,
+        "zoomTo": 2.15,
+        "markers": [
+          {
+            "lat": 49.4,
+            "lon": -0.9,
+            "label": "NORMANDY"
+          }
+        ]
+      },
+      "sfx": [
+        "impact"
+      ]
+    },
+    {
+      "segment": "s02",
+      "component": "GlobeFocus",
+      "props": {
+        "kicker": "1940 → 1944",
+        "title": "OCCUPIED EUROPE",
+        "subtitle": "Four years under German occupation in the west",
+        "focus": {
+          "lat": 49.0,
+          "lon": 4.0
+        },
+        "startLon": 20,
+        "zoomTo": 1.7,
+        "markers": [
+          {
+            "lat": 51.5,
+            "lon": -0.12,
+            "label": "LONDON",
+            "dx": -3
+          },
+          {
+            "lat": 48.86,
+            "lon": 2.35,
+            "label": "PARIS"
+          },
+          {
+            "lat": 52.52,
+            "lon": 13.4,
+            "label": "BERLIN",
+            "dx": 3
+          }
+        ]
+      },
+      "sfx": [
+        "whoosh"
+      ]
+    },
+    {
+      "segment": "s03",
+      "component": "RegionMap",
+      "props": {
+        "kicker": "OPERATION FORTITUDE",
+        "title": "THE DECEPTION",
+        "center": {
+          "lat": 50.2,
+          "lon": 0.6
+        },
+        "halfWidthDeg": 4.0,
+        "tilt": 0.9,
+        "markers": [
+          {
+            "lat": 51.5,
+            "lon": -0.12,
+            "label": "LONDON"
+          },
+          {
+            "lat": 50.96,
+            "lon": 1.85,
+            "label": "CALAIS"
+          },
+          {
+            "lat": 49.18,
+            "lon": -0.37,
+            "label": "NORMANDY"
+          }
+        ],
+        "arrows": [
+          {
+            "from": {
+              "lat": 51.2,
+              "lon": 0.9
+            },
+            "to": {
+              "lat": 50.9,
+              "lon": 1.8
+            },
+            "label": "EXPECTED",
+            "style": "dashed",
+            "tone": "deception",
+            "delay": 0.15
+          },
+          {
+            "from": {
+              "lat": 50.55,
+              "lon": -1.1
+            },
+            "to": {
+              "lat": 49.4,
+              "lon": -0.6
+            },
+            "label": "ACTUAL",
+            "style": "solid",
+            "tone": "primary",
+            "delay": 0.55
+          }
+        ],
+        "mapNote": "Stylised map · coastlines only",
+        "dist": 19
+      },
+      "sfx": [
+        "whoosh",
+        "tick"
+      ]
+    },
+    {
+      "segment": "s04",
+      "component": "AtmosphereTimeline",
+      "props": {
+        "mood": "storm",
+        "kicker": "THE WEATHER GAMBLE",
+        "title": "ONE DAY'S DELAY",
+        "events": [
+          {
+            "date": "4 JUN",
+            "label": "Landing postponed 24 hours",
+            "at": 0.12
+          },
+          {
+            "date": "5 JUN",
+            "label": "Forecast: a brief break",
+            "at": 0.45
+          },
+          {
+            "date": "5 JUN",
+            "label": "Eisenhower orders: go",
+            "at": 0.78
+          }
+        ]
+      },
+      "sfx": [
+        "rain",
+        "whoosh"
+      ]
+    },
+    {
+      "segment": "s05",
+      "component": "RegionMap",
+      "props": {
+        "kicker": "NIGHT · 5–6 JUNE",
+        "title": "AIRBORNE ASSAULT",
+        "center": {
+          "lat": 49.35,
+          "lon": -1.0
+        },
+        "halfWidthDeg": 1.5,
+        "tilt": 0.55,
+        "night": true,
+        "paradrop": {
+          "count": 140,
+          "center": {
+            "lat": 49.38,
+            "lon": -1.25
+          },
+          "spread": 0.28
+        },
+        "stat": {
+          "value": 13000,
+          "prefix": "~",
+          "label": "PARATROOPERS",
+          "tag": "approx."
+        },
+        "mapNote": "Stylised map · drop zones approximate",
+        "dist": 14
+      },
+      "sfx": [
+        "plane"
+      ]
+    },
+    {
+      "segment": "s06",
+      "component": "RegionMap",
+      "props": {
+        "kicker": "H-HOUR · DAWN",
+        "title": "FIVE BEACHES",
+        "center": {
+          "lat": 49.3,
+          "lon": -0.73
+        },
+        "halfWidthDeg": 1.15,
+        "tilt": 0.6,
+        "zones": [
+          {
+            "lat": 49.42,
+            "lon": -1.17,
+            "label": "UTAH",
+            "sub": "U.S.",
+            "tone": "us",
+            "delay": 0.1,
+            "level": 0
+          },
+          {
+            "lat": 49.37,
+            "lon": -0.86,
+            "label": "OMAHA",
+            "sub": "U.S.",
+            "tone": "us",
+            "delay": 0.25,
+            "level": 1
+          },
+          {
+            "lat": 49.34,
+            "lon": -0.58,
+            "label": "GOLD",
+            "sub": "BRITISH",
+            "tone": "uk",
+            "delay": 0.4,
+            "level": 2
+          },
+          {
+            "lat": 49.33,
+            "lon": -0.42,
+            "label": "JUNO",
+            "sub": "CANADIAN",
+            "tone": "ca",
+            "delay": 0.55,
+            "level": 0
+          },
+          {
+            "lat": 49.3,
+            "lon": -0.29,
+            "label": "SWORD",
+            "sub": "BRITISH",
+            "tone": "uk",
+            "delay": 0.7,
+            "level": 1
+          }
+        ],
+        "stat": {
+          "value": 156000,
+          "prefix": "156,000+",
+          "label": "ALLIED TROOPS, 6 JUNE",
+          "tag": "incl. airborne · sources vary",
+          "static": true
+        },
+        "mapNote": "Stylised map · beach positions approximate",
+        "dist": 17.5
+      },
+      "sfx": [
+        "tick",
+        "boom"
+      ]
+    },
+    {
+      "segment": "s07",
+      "component": "AtmosphereTimeline",
+      "props": {
+        "mood": "dawn",
+        "terrain": true,
+        "kicker": "OMAHA BEACH",
+        "title": "THE HARDEST BEACH",
+        "events": [
+          {
+            "date": "06:30",
+            "label": "H-Hour: U.S. landings begin",
+            "at": 0.1
+          },
+          {
+            "date": "MORNING",
+            "label": "Troops pinned down at the shoreline",
+            "at": 0.45
+          },
+          {
+            "date": "EVENING",
+            "label": "A narrow foothold held",
+            "at": 0.8
+          }
+        ]
+      },
+      "sfx": [
+        "boom",
+        "whoosh"
+      ]
+    },
+    {
+      "segment": "s08",
+      "component": "AtmosphereTimeline",
+      "props": {
+        "mood": "warm",
+        "kicker": "BEHIND THE NUMBERS",
+        "title": "PEOPLE, NOT STATISTICS",
+        "lines": [
+          {
+            "text": "Young soldiers, many in their first battle",
+            "at": 0.15
+          },
+          {
+            "text": "French families in the path of war",
+            "at": 0.55
+          }
+        ]
+      },
+      "sfx": [
+        "bell"
+      ]
+    },
+    {
+      "segment": "s09",
+      "component": "StatBars",
+      "props": {
+        "kicker": "THE COST · 6 JUNE 1944",
+        "title": "LOSSES",
+        "bars": [
+          {
+            "label": "ALLIED DEAD",
+            "value": 4414,
+            "display": "≥ 4,400",
+            "tag": "confirmed",
+            "note": "Counts differ slightly by source (4,414 / 4,441)"
+          },
+          {
+            "label": "GERMAN LOSSES",
+            "value": 6500,
+            "rangeMin": 4000,
+            "rangeMax": 9000,
+            "display": "4,000 – 9,000",
+            "tag": "estimate",
+            "note": "Killed, wounded or missing"
+          }
+        ],
+        "max": 9500,
+        "footnote": "Estimates; records are incomplete"
+      },
+      "sfx": [
+        "tick",
+        "low"
+      ]
+    },
+    {
+      "segment": "s10",
+      "component": "GlobeFocus",
+      "props": {
+        "kicker": "CONSEQUENCES",
+        "title": "THE WESTERN FRONT",
+        "focus": {
+          "lat": 49.0,
+          "lon": 2.0
+        },
+        "startLon": -2,
+        "zoomTo": 1.6,
+        "markers": [
+          {
+            "lat": 49.18,
+            "lon": -0.37,
+            "label": "NORMANDY",
+            "dx": -3.5
+          },
+          {
+            "lat": 48.86,
+            "lon": 2.35,
+            "label": "PARIS",
+            "dx": 3
+          }
+        ],
+        "timeline": [
+          {
+            "date": "6 JUN 1944",
+            "label": "Normandy landings",
+            "at": 0.05
+          },
+          {
+            "date": "25 AUG 1944",
+            "label": "Paris liberated",
+            "at": 0.4
+          },
+          {
+            "date": "8 MAY 1945",
+            "label": "VE Day: war in Europe ends",
+            "at": 0.75
+          }
+        ]
+      },
+      "sfx": [
+        "whoosh",
+        "bell"
+      ]
+    }
+  ],
+  "endCard": {
+    "seconds": 4,
+    "title": "WORLD IN 90",
+    "tagline": "History in ninety seconds.",
+    "footer": "Sources & fact-check notes in description"
+  },
+  "factCheck": [
+    {
+      "id": "f-date",
+      "claim": "The Normandy landings began on 6 June 1944.",
+      "status": "confirmed",
+      "sources": [
+        "nww2m-dday",
+        "iwm-weather",
+        "britannica-dday"
+      ]
+    },
+    {
+      "id": "f-largest",
+      "claim": "It is described as the largest amphibious invasion in history.",
+      "status": "confirmed",
+      "sources": [
+        "britannica-dday",
+        "history-dday-facts"
+      ],
+      "note": "Standard characterisation by multiple reference works."
+    },
+    {
+      "id": "f-occupation",
+      "claim": "Germany had occupied much of Western Europe (France from 1940) for roughly four years by 1944.",
+      "status": "confirmed",
+      "sources": [
+        "britannica-dday"
+      ],
+      "note": "France fell June 1940; 'four years' is approximate."
+    },
+    {
+      "id": "f-overlord",
+      "claim": "The invasion was Operation Overlord (landing phase: Neptune), under Supreme Commander Dwight D. Eisenhower.",
+      "status": "confirmed",
+      "sources": [
+        "britannica-dday",
+        "history-dday-facts"
+      ]
+    },
+    {
+      "id": "f-fortitude",
+      "claim": "Operation Fortitude was an Allied deception plan that encouraged German expectation of a landing in the Pas-de-Calais.",
+      "status": "confirmed",
+      "sources": [
+        "fortitude-source",
+        "britannica-fortitude"
+      ],
+      "note": "Corroborated by IWM, Britannica and English Heritage. Calais is shorthand for the Pas-de-Calais region."
+    },
+    {
+      "id": "f-weather",
+      "claim": "The landing was postponed from 5 to 6 June because of bad weather; Eisenhower confirmed the go-ahead on 5 June after a forecast of a temporary improvement.",
+      "status": "confirmed",
+      "sources": [
+        "iwm-weather",
+        "nww2m-weather",
+        "natarchives-stagg"
+      ],
+      "note": "Accounts differ in minor timing of the 4 June postponement; 'the evening of 4 June' is not asserted."
+    },
+    {
+      "id": "f-airborne",
+      "claim": "More than 13,000 Allied paratroopers dropped behind enemy lines in the hours before the landings.",
+      "status": "confirmed",
+      "sources": [
+        "history-dday-facts"
+      ],
+      "note": "Reported as 'about 13,000'; additional glider-borne troops not counted."
+    },
+    {
+      "id": "f-beaches",
+      "claim": "Landings took place on five beaches: Utah, Omaha (U.S.), Gold, Sword (British), Juno (Canadian).",
+      "status": "confirmed",
+      "sources": [
+        "nww2m-dday",
+        "history-dday-facts"
+      ]
+    },
+    {
+      "id": "f-troops",
+      "claim": "More than 156,000 Allied troops landed or dropped on 6 June.",
+      "status": "disputed",
+      "sources": [
+        "history-dday-facts",
+        "cnn-fast-facts"
+      ],
+      "note": "Sources give 156,000 (History.com) to 160,000+ (CNN). Narration says 'more than one hundred fifty thousand'; on-screen says '156,000+ ... sources vary'."
+    },
+    {
+      "id": "f-omaha",
+      "claim": "Omaha was the most heavily contested beach; troops were pinned down and held only a narrow foothold by evening.",
+      "status": "confirmed",
+      "sources": [
+        "nww2m-dday",
+        "history-dday-facts"
+      ],
+      "note": "H-Hour at the U.S. beaches was 06:30."
+    },
+    {
+      "id": "f-civilians",
+      "claim": "French civilians were affected: estimates of civilian deaths in the wider Battle of Normandy range from ~12,000 to ~20,000.",
+      "status": "disputed",
+      "sources": [
+        "britannica-casualties",
+        "warhistory-civilians"
+      ],
+      "note": "No civilian figure is shown on screen; narration mentions families only qualitatively."
+    },
+    {
+      "id": "f-allied-dead",
+      "claim": "At least 4,414 Allied dead on D-Day (4,441 per CWGC).",
+      "status": "confirmed",
+      "sources": [
+        "history-casualties",
+        "cwgc-casualties"
+      ],
+      "note": "On-screen '≥ 4,400' with note of source variance."
+    },
+    {
+      "id": "f-german-losses",
+      "claim": "German losses on D-Day estimated at 4,000–9,000 killed, wounded or missing.",
+      "status": "estimate",
+      "sources": [
+        "history-casualties",
+        "cwgc-casualties"
+      ],
+      "note": "Presented explicitly as an estimate with a range."
+    },
+    {
+      "id": "f-paris",
+      "claim": "Paris was liberated on 25 August 1944.",
+      "status": "confirmed",
+      "sources": [
+        "nww2m-paris",
+        "britannica-dday"
+      ],
+      "note": "Cross-checked: National WWII Museum and Britannica both give 25 August 1944 (German garrison surrendered next morning)."
+    },
+    {
+      "id": "f-ve",
+      "claim": "Germany's surrender: signed 7 May 1945 at Reims, formalised 8 May in Berlin; VE Day is 8 May 1945. This is within a year of D-Day.",
+      "status": "confirmed",
+      "sources": [
+        "natarchives-ve",
+        "britannica-dday"
+      ],
+      "note": "Surrender date differs by ceremony (7 vs 8 May). On-screen text uses 'VE Day, 8 May 1945'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "nww2m-dday",
+      "title": "D-Day fact sheet (Normandy invasion)",
+      "publisher": "The National WWII Museum",
+      "type": "museum",
+      "url": "https://www.nationalww2museum.org/sites/default/files/2017-07/normandy-dday-invasion-fact-sheet.pdf",
+      "accessed": "2026-11-28",
+      "via": "search listing only; page not directly fetched (host blocked in sandbox)"
+    },
+    {
+      "id": "nww2m-weather",
+      "title": "Pressure: The D-Day Weather Forecast Story",
+      "publisher": "The National WWII Museum",
+      "type": "museum",
+      "url": "https://www.nationalww2museum.org/war/articles/pressure-d-day-weather-forecast-story",
+      "accessed": "2026-11-28",
+      "via": "search listing only"
+    },
+    {
+      "id": "iwm-weather",
+      "title": "How D-Day was delayed by a weather forecast",
+      "publisher": "Imperial War Museums",
+      "type": "museum",
+      "url": "https://www.iwm.org.uk/history/second-world-war/d-day/how-d-day-was-delayed-by-a-weather-forecast",
+      "accessed": "2026-11-28",
+      "via": "search listing only"
+    },
+    {
+      "id": "natarchives-stagg",
+      "title": "James Stagg: the weatherman who turned the tide of D-Day",
+      "publisher": "The National Archives (UK)",
+      "type": "archive",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/james-stagg-the-weatherman-who-turned-the-tide-of-d-day/",
+      "accessed": "2026-11-28",
+      "via": "search summary"
+    },
+    {
+      "id": "cwgc-casualties",
+      "title": "D-Day casualties in numbers",
+      "publisher": "Commonwealth War Graves Commission",
+      "type": "official institution",
+      "url": "https://admin.cwgc.org/our-work/blog/d-day-casualties-in-numbers/",
+      "accessed": "2026-11-28",
+      "via": "search summary"
+    },
+    {
+      "id": "britannica-dday",
+      "title": "D-Day / Normandy Invasion",
+      "publisher": "Encyclopaedia Britannica",
+      "type": "reference",
+      "url": "https://www.britannica.com/event/D-Day",
+      "accessed": "2026-11-28",
+      "via": "search summary; reference work, not primary"
+    },
+    {
+      "id": "britannica-casualties",
+      "title": "Estimated battle casualties during the Normandy invasion on June 6, 1944",
+      "publisher": "Encyclopaedia Britannica",
+      "type": "reference",
+      "url": "https://www.britannica.com/story/estimated-battle-casualties-during-the-normandy-invasion-on-june-6-1944",
+      "accessed": "2026-11-28",
+      "via": "search summary"
+    },
+    {
+      "id": "history-dday-facts",
+      "title": "D-Day facts (Dave Roos)",
+      "publisher": "HISTORY.com",
+      "type": "secondary",
+      "url": "https://www.history.com/articles/d-day-normandy-wwii-facts",
+      "accessed": "2026-11-28",
+      "via": "search summary"
+    },
+    {
+      "id": "history-casualties",
+      "title": "D-Day casualties and deaths of the Allies",
+      "publisher": "HISTORY.com",
+      "type": "secondary",
+      "url": "https://www.history.com/articles/d-day-casualties-deaths-allies",
+      "accessed": "2026-11-28",
+      "via": "search summary"
+    },
+    {
+      "id": "cnn-fast-facts",
+      "title": "D-Day Fast Facts",
+      "publisher": "CNN",
+      "type": "secondary",
+      "url": "https://www.wral.com/d-day-fast-facts/21443111/",
+      "accessed": "2026-11-28",
+      "via": "search summary (syndicated)"
+    },
+    {
+      "id": "warhistory-civilians",
+      "title": "How many civilians lost their lives during the Allied invasion of Normandy",
+      "publisher": "War History Online",
+      "type": "secondary (low weight)",
+      "url": "https://warhistoryonline.com/msn/how-many-civilians-lost-their-lives-during-the-allied-invasion-of-normandy.html",
+      "accessed": "2026-11-28",
+      "via": "search summary; used only to show the range is disputed"
+    },
+    {
+      "id": "fortitude-source",
+      "title": "Parachuting dummies and inflatable tanks (D-Day deception)",
+      "publisher": "Imperial War Museums",
+      "type": "museum",
+      "url": "https://www.iwm.org.uk/history/second-world-war/d-day/parachuting-dummies-and-inflatable-tanks",
+      "accessed": "2026-11-28",
+      "via": "search listing; corroborated by Britannica 'Operation Fortitude' and English Heritage (Dover Castle) summaries"
+    },
+    {
+      "id": "land-data",
+      "title": "Natural Earth land polygons (via world-atlas npm, 1:50m)",
+      "publisher": "Natural Earth (public domain)",
+      "type": "map data",
+      "url": "https://www.naturalearthdata.com/",
+      "accessed": "2026-11-28",
+      "via": "npm package world-atlas@2.0.2"
+    },
+    {
+      "id": "nww2m-paris",
+      "title": "The Liberation of Paris",
+      "publisher": "The National WWII Museum",
+      "type": "museum",
+      "url": "https://www.nationalww2museum.org/war/articles/liberation-paris",
+      "accessed": "2026-11-28",
+      "via": "search summary"
+    },
+    {
+      "id": "natarchives-ve",
+      "title": "80th Anniversary of VE Day: End of WWII in Europe",
+      "publisher": "U.S. National Archives",
+      "type": "archive",
+      "url": "https://visit.archives.gov/whats-on/explore-exhibits/80th-anniversary-ve-day-end-wwii-europe",
+      "accessed": "2026-11-28",
+      "via": "search summary"
+    },
+    {
+      "id": "britannica-fortitude",
+      "title": "Operation Fortitude",
+      "publisher": "Encyclopaedia Britannica",
+      "type": "reference",
+      "url": "https://www.britannica.com/event/Operation-Fortitude",
+      "accessed": "2026-11-28",
+      "via": "search listing (britannica.com print article)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "world-in-90",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WORLD IN 90 — reusable Remotion + React Three Fiber production system for 90-second documentary shorts.",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "validate": "tsx pipeline/validate.ts",
+    "build:episode": "tsx pipeline/build-episode.ts",
+    "audio": "tsx pipeline/audio.ts",
+    "render": "tsx pipeline/render.ts",
+    "thumbnail": "tsx pipeline/thumbnail.ts",
+    "qc": "tsx pipeline/qc.ts",
+    "new": "tsx pipeline/new-episode.ts"
+  },
+  "dependencies": {
+    "@react-three/drei": "9.122.0",
+    "@react-three/fiber": "8.18.0",
+    "@remotion/cli": "4.0.300",
+    "@remotion/media-utils": "4.0.300",
+    "@remotion/three": "4.0.300",
+    "@types/d3-geo": "^3.1.1",
+    "@types/topojson-client": "^3.1.5",
+    "d3-geo": "^3.1.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.300",
+    "three": "0.170.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@remotion/renderer": "4.0.300",
+    "@types/react": "18.3.12",
+    "@types/three": "0.170.0",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "id": "ep-template",
+    "slug": "template",
+    "series": "WORLD IN 90",
+    "episodeNumber": 0,
+    "title": "TITLE",
+    "topic": "TOPIC",
+    "category": "World wars",
+    "language": "en",
+    "durationSec": 90,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "verifiedThrough": "YYYY-MM-DD",
+    "ongoingConflict": false,
+    "editorialNote": "Historical event; no ongoing-conflict disclaimer required. Facts last checked on the verification date above.",
+    "voice": {
+      "provider": "ElevenLabs",
+      "voiceName": "Adrian - Cinematic History Storyteller",
+      "voiceId": "eQ3CIG9xw3bKocVQVkg2",
+      "model": "eleven_v4"
+    }
+  },
+  "narration": [
+    {
+      "id": "s01",
+      "text": "Replace with spoken text (numbers written as words).",
+      "display": "Replace with on-screen caption text.",
+      "facts": [
+        "f-1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "segment": "s01",
+      "component": "GlobeFocus",
+      "props": {
+        "kicker": "WORLD IN 90 · EPISODE 1",
+        "title": "D-DAY",
+        "subtitle": "6 JUNE 1944",
+        "focus": {
+          "lat": 49.4,
+          "lon": -0.9
+        },
+        "startLon": 70,
+        "zoomTo": 2.15,
+        "markers": [
+          {
+            "lat": 49.4,
+            "lon": -0.9,
+            "label": "NORMANDY"
+          }
+        ]
+      },
+      "sfx": [
+        "impact"
+      ]
+    }
+  ],
+  "endCard": {
+    "seconds": 4,
+    "title": "WORLD IN 90",
+    "tagline": "History in ninety seconds.",
+    "footer": "Sources & fact-check notes in description"
+  },
+  "factCheck": [
+    {
+      "id": "f-1",
+      "claim": "CLAIM",
+      "status": "confirmed",
+      "sources": [
+        "src-1",
+        "src-2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "title": "",
+      "publisher": "",
+      "type": "museum|archive|university|official",
+      "url": "",
+      "accessed": "YYYY-MM-DD"
+    },
+    {
+      "id": "src-2",
+      "title": "",
+      "publisher": "",
+      "type": "",
+      "url": "",
+      "accessed": "YYYY-MM-DD"
+    }
+  ]
+}

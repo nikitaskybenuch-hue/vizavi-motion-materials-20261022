@@ -1,0 +1,2542 @@
+{
+ "meta": {
+  "id": "ep001-d-day",
+  "slug": "d-day",
+  "series": "WORLD IN 90",
+  "episodeNumber": 1,
+  "title": "D-Day: The Longest Day",
+  "topic": "Allied landings in Normandy, 6 June 1944 (Operation Overlord / Operation Neptune)",
+  "category": "World wars",
+  "language": "en",
+  "durationSec": 90,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verifiedThrough": "2026-11-28",
+  "ongoingConflict": false,
+  "editorialNote": "Historical event; no ongoing-conflict disclaimer required. Facts last checked on the verification date above.",
+  "voice": {
+   "provider": "ElevenLabs",
+   "voiceName": "Adrian - Cinematic History Storyteller",
+   "voiceId": "eQ3CIG9xw3bKocVQVkg2",
+   "model": "eleven_v4"
+  }
+ },
+ "totalFrames": 2700,
+ "timingSource": "estimated",
+ "tempo": 1,
+ "segments": [
+  {
+   "id": "s01",
+   "text": "June sixth, nineteen forty-four. Before dawn, the largest amphibious invasion in history begins on the coast of Normandy.",
+   "display": "June 6th, 1944. Before dawn, the largest amphibious invasion in history begins on the coast of Normandy.",
+   "startSec": 0.9,
+   "endSec": 10.200000000000001,
+   "words": [
+    {
+     "w": "June",
+     "start": 0.98,
+     "end": 1.4133333333333333
+    },
+    {
+     "w": "6th,",
+     "start": 1.4133333333333333,
+     "end": 1.8466666666666667
+    },
+    {
+     "w": "1944.",
+     "start": 1.8466666666666667,
+     "end": 2.366666666666667
+    },
+    {
+     "w": "Before",
+     "start": 2.366666666666667,
+     "end": 2.9733333333333336
+    },
+    {
+     "w": "dawn,",
+     "start": 2.9733333333333336,
+     "end": 3.4933333333333336
+    },
+    {
+     "w": "the",
+     "start": 3.4933333333333336,
+     "end": 3.8400000000000007
+    },
+    {
+     "w": "largest",
+     "start": 3.8400000000000007,
+     "end": 4.533333333333334
+    },
+    {
+     "w": "amphibious",
+     "start": 4.533333333333334,
+     "end": 5.486666666666666
+    },
+    {
+     "w": "invasion",
+     "start": 5.486666666666666,
+     "end": 6.2666666666666675
+    },
+    {
+     "w": "in",
+     "start": 6.2666666666666675,
+     "end": 6.526666666666667
+    },
+    {
+     "w": "history",
+     "start": 6.526666666666667,
+     "end": 7.220000000000001
+    },
+    {
+     "w": "begins",
+     "start": 7.220000000000001,
+     "end": 7.826666666666668
+    },
+    {
+     "w": "on",
+     "start": 7.826666666666668,
+     "end": 8.086666666666668
+    },
+    {
+     "w": "the",
+     "start": 8.086666666666668,
+     "end": 8.433333333333335
+    },
+    {
+     "w": "coast",
+     "start": 8.433333333333335,
+     "end": 8.953333333333335
+    },
+    {
+     "w": "of",
+     "start": 8.953333333333335,
+     "end": 9.213333333333335
+    },
+    {
+     "w": "Normandy.",
+     "start": 9.213333333333335,
+     "end": 10.080000000000002
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "text": "For four years, Germany had occupied Western Europe. Operation Overlord aimed to break its hold.",
+   "display": "For four years, Germany had occupied Western Europe. Operation Overlord aimed to break its hold.",
+   "startSec": 10.500000000000002,
+   "endSec": 18.3,
+   "words": [
+    {
+     "w": "For",
+     "start": 10.580000000000002,
+     "end": 10.893402061855673
+    },
+    {
+     "w": "four",
+     "start": 10.893402061855673,
+     "end": 11.285154639175259
+    },
+    {
+     "w": "years,",
+     "start": 11.285154639175259,
+     "end": 11.833608247422681
+    },
+    {
+     "w": "Germany",
+     "start": 11.833608247422681,
+     "end": 12.460412371134023
+    },
+    {
+     "w": "had",
+     "start": 12.460412371134023,
+     "end": 12.773814432989692
+    },
+    {
+     "w": "occupied",
+     "start": 12.773814432989692,
+     "end": 13.47896907216495
+    },
+    {
+     "w": "Western",
+     "start": 13.47896907216495,
+     "end": 14.105773195876289
+    },
+    {
+     "w": "Europe.",
+     "start": 14.105773195876289,
+     "end": 14.73257731958763
+    },
+    {
+     "w": "Operation",
+     "start": 14.73257731958763,
+     "end": 15.516082474226804
+    },
+    {
+     "w": "Overlord",
+     "start": 15.516082474226804,
+     "end": 16.22123711340206
+    },
+    {
+     "w": "aimed",
+     "start": 16.22123711340206,
+     "end": 16.69134020618557
+    },
+    {
+     "w": "to",
+     "start": 16.69134020618557,
+     "end": 16.92639175257732
+    },
+    {
+     "w": "break",
+     "start": 16.92639175257732,
+     "end": 17.396494845360824
+    },
+    {
+     "w": "its",
+     "start": 17.396494845360824,
+     "end": 17.709896907216496
+    },
+    {
+     "w": "hold.",
+     "start": 17.709896907216496,
+     "end": 18.18
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "text": "Operation Fortitude, a deception campaign, pointed Germany toward Calais. The real target was Normandy.",
+   "display": "Operation Fortitude, a deception campaign, pointed Germany toward Calais. The real target was Normandy.",
+   "startSec": 18.6,
+   "endSec": 25.900000000000002,
+   "words": [
+    {
+     "w": "Operation",
+     "start": 18.68,
+     "end": 19.362692307692306
+    },
+    {
+     "w": "Fortitude,",
+     "start": 19.362692307692306,
+     "end": 20.113653846153845
+    },
+    {
+     "w": "a",
+     "start": 20.113653846153845,
+     "end": 20.25019230769231
+    },
+    {
+     "w": "deception",
+     "start": 20.25019230769231,
+     "end": 20.932884615384616
+    },
+    {
+     "w": "campaign,",
+     "start": 20.932884615384616,
+     "end": 21.615576923076922
+    },
+    {
+     "w": "pointed",
+     "start": 21.615576923076922,
+     "end": 22.16173076923077
+    },
+    {
+     "w": "Germany",
+     "start": 22.16173076923077,
+     "end": 22.707884615384614
+    },
+    {
+     "w": "toward",
+     "start": 22.707884615384614,
+     "end": 23.185769230769232
+    },
+    {
+     "w": "Calais.",
+     "start": 23.185769230769232,
+     "end": 23.731923076923078
+    },
+    {
+     "w": "The",
+     "start": 23.731923076923078,
+     "end": 24.005000000000003
+    },
+    {
+     "w": "real",
+     "start": 24.005000000000003,
+     "end": 24.346346153846156
+    },
+    {
+     "w": "target",
+     "start": 24.346346153846156,
+     "end": 24.82423076923077
+    },
+    {
+     "w": "was",
+     "start": 24.82423076923077,
+     "end": 25.097307692307695
+    },
+    {
+     "w": "Normandy.",
+     "start": 25.097307692307695,
+     "end": 25.78
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "text": "Storms delayed the landing by a day. Then a forecast promised a break, and Eisenhower gave the order.",
+   "display": "Storms delayed the landing by a day. Then a forecast promised a break, and Eisenhower gave the order.",
+   "startSec": 26.200000000000003,
+   "endSec": 35.5,
+   "words": [
+    {
+     "w": "Storms",
+     "start": 26.28,
+     "end": 26.90450980392157
+    },
+    {
+     "w": "delayed",
+     "start": 26.90450980392157,
+     "end": 27.61823529411765
+    },
+    {
+     "w": "the",
+     "start": 27.61823529411765,
+     "end": 27.975098039215688
+    },
+    {
+     "w": "landing",
+     "start": 27.975098039215688,
+     "end": 28.688823529411767
+    },
+    {
+     "w": "by",
+     "start": 28.688823529411767,
+     "end": 28.956470588235295
+    },
+    {
+     "w": "a",
+     "start": 28.956470588235295,
+     "end": 29.134901960784315
+    },
+    {
+     "w": "day.",
+     "start": 29.134901960784315,
+     "end": 29.580980392156864
+    },
+    {
+     "w": "Then",
+     "start": 29.580980392156864,
+     "end": 30.027058823529412
+    },
+    {
+     "w": "a",
+     "start": 30.027058823529412,
+     "end": 30.205490196078433
+    },
+    {
+     "w": "forecast",
+     "start": 30.205490196078433,
+     "end": 31.008431372549023
+    },
+    {
+     "w": "promised",
+     "start": 31.008431372549023,
+     "end": 31.81137254901961
+    },
+    {
+     "w": "a",
+     "start": 31.81137254901961,
+     "end": 31.98980392156863
+    },
+    {
+     "w": "break,",
+     "start": 31.98980392156863,
+     "end": 32.6143137254902
+    },
+    {
+     "w": "and",
+     "start": 32.6143137254902,
+     "end": 32.97117647058824
+    },
+    {
+     "w": "Eisenhower",
+     "start": 32.97117647058824,
+     "end": 33.952549019607844
+    },
+    {
+     "w": "gave",
+     "start": 33.952549019607844,
+     "end": 34.39862745098039
+    },
+    {
+     "w": "the",
+     "start": 34.39862745098039,
+     "end": 34.75549019607843
+    },
+    {
+     "w": "order.",
+     "start": 34.75549019607843,
+     "end": 35.38
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "text": "In the night, some thirteen thousand paratroopers dropped behind enemy lines.",
+   "display": "In the night, some thirteen thousand paratroopers dropped behind enemy lines.",
+   "startSec": 35.800000000000004,
+   "endSec": 41.6,
+   "words": [
+    {
+     "w": "In",
+     "start": 35.88,
+     "end": 36.09538461538462
+    },
+    {
+     "w": "the",
+     "start": 36.09538461538462,
+     "end": 36.3825641025641
+    },
+    {
+     "w": "night,",
+     "start": 36.3825641025641,
+     "end": 36.88512820512821
+    },
+    {
+     "w": "some",
+     "start": 36.88512820512821,
+     "end": 37.24410256410257
+    },
+    {
+     "w": "thirteen",
+     "start": 37.24410256410257,
+     "end": 37.89025641025641
+    },
+    {
+     "w": "thousand",
+     "start": 37.89025641025641,
+     "end": 38.53641025641026
+    },
+    {
+     "w": "paratroopers",
+     "start": 38.53641025641026,
+     "end": 39.469743589743594
+    },
+    {
+     "w": "dropped",
+     "start": 39.469743589743594,
+     "end": 40.044102564102566
+    },
+    {
+     "w": "behind",
+     "start": 40.044102564102566,
+     "end": 40.54666666666667
+    },
+    {
+     "w": "enemy",
+     "start": 40.54666666666667,
+     "end": 40.9774358974359
+    },
+    {
+     "w": "lines.",
+     "start": 40.9774358974359,
+     "end": 41.480000000000004
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "text": "At dawn, five beaches: Utah, Omaha, Gold, Juno and Sword. Over one hundred fifty thousand troops landed that day.",
+   "display": "At dawn, five beaches: Utah, Omaha, Gold, Juno and Sword. Over one hundred fifty thousand troops landed that day.",
+   "startSec": 41.900000000000006,
+   "endSec": 51.7,
+   "words": [
+    {
+     "w": "At",
+     "start": 41.980000000000004,
+     "end": 42.23263157894737
+    },
+    {
+     "w": "dawn,",
+     "start": 42.23263157894737,
+     "end": 42.73789473684211
+    },
+    {
+     "w": "five",
+     "start": 42.73789473684211,
+     "end": 43.15894736842106
+    },
+    {
+     "w": "beaches:",
+     "start": 43.15894736842106,
+     "end": 43.916842105263164
+    },
+    {
+     "w": "Utah,",
+     "start": 43.916842105263164,
+     "end": 44.4221052631579
+    },
+    {
+     "w": "Omaha,",
+     "start": 44.4221052631579,
+     "end": 45.01157894736843
+    },
+    {
+     "w": "Gold,",
+     "start": 45.01157894736843,
+     "end": 45.516842105263166
+    },
+    {
+     "w": "Juno",
+     "start": 45.516842105263166,
+     "end": 45.93789473684211
+    },
+    {
+     "w": "and",
+     "start": 45.93789473684211,
+     "end": 46.27473684210527
+    },
+    {
+     "w": "Sword.",
+     "start": 46.27473684210527,
+     "end": 46.864210526315794
+    },
+    {
+     "w": "Over",
+     "start": 46.864210526315794,
+     "end": 47.28526315789474
+    },
+    {
+     "w": "one",
+     "start": 47.28526315789474,
+     "end": 47.6221052631579
+    },
+    {
+     "w": "hundred",
+     "start": 47.6221052631579,
+     "end": 48.295789473684216
+    },
+    {
+     "w": "fifty",
+     "start": 48.295789473684216,
+     "end": 48.801052631578955
+    },
+    {
+     "w": "thousand",
+     "start": 48.801052631578955,
+     "end": 49.55894736842106
+    },
+    {
+     "w": "troops",
+     "start": 49.55894736842106,
+     "end": 50.14842105263158
+    },
+    {
+     "w": "landed",
+     "start": 50.14842105263158,
+     "end": 50.73789473684211
+    },
+    {
+     "w": "that",
+     "start": 50.73789473684211,
+     "end": 51.15894736842105
+    },
+    {
+     "w": "day.",
+     "start": 51.15894736842105,
+     "end": 51.580000000000005
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "text": "Omaha was the hardest. Heavy fire pinned troops down, but by evening they held a foothold.",
+   "display": "Omaha was the hardest. Heavy fire pinned troops down, but by evening they held a foothold.",
+   "startSec": 52.00000000000001,
+   "endSec": 60.30000000000001,
+   "words": [
+    {
+     "w": "Omaha",
+     "start": 52.080000000000005,
+     "end": 52.61406593406594
+    },
+    {
+     "w": "was",
+     "start": 52.61406593406594,
+     "end": 52.970109890109896
+    },
+    {
+     "w": "the",
+     "start": 52.970109890109896,
+     "end": 53.32615384615385
+    },
+    {
+     "w": "hardest.",
+     "start": 53.32615384615385,
+     "end": 54.127252747252754
+    },
+    {
+     "w": "Heavy",
+     "start": 54.127252747252754,
+     "end": 54.66131868131869
+    },
+    {
+     "w": "fire",
+     "start": 54.66131868131869,
+     "end": 55.10637362637364
+    },
+    {
+     "w": "pinned",
+     "start": 55.10637362637364,
+     "end": 55.72945054945056
+    },
+    {
+     "w": "troops",
+     "start": 55.72945054945056,
+     "end": 56.352527472527484
+    },
+    {
+     "w": "down,",
+     "start": 56.352527472527484,
+     "end": 56.88659340659342
+    },
+    {
+     "w": "but",
+     "start": 56.88659340659342,
+     "end": 57.242637362637375
+    },
+    {
+     "w": "by",
+     "start": 57.242637362637375,
+     "end": 57.50967032967034
+    },
+    {
+     "w": "evening",
+     "start": 57.50967032967034,
+     "end": 58.22175824175825
+    },
+    {
+     "w": "they",
+     "start": 58.22175824175825,
+     "end": 58.6668131868132
+    },
+    {
+     "w": "held",
+     "start": 58.6668131868132,
+     "end": 59.11186813186814
+    },
+    {
+     "w": "a",
+     "start": 59.11186813186814,
+     "end": 59.28989010989012
+    },
+    {
+     "w": "foothold.",
+     "start": 59.28989010989012,
+     "end": 60.180000000000014
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "text": "Behind the numbers were young soldiers, and French families caught in the war.",
+   "display": "Behind the numbers were young soldiers, and French families caught in the war.",
+   "startSec": 60.60000000000001,
+   "endSec": 67.4,
+   "words": [
+    {
+     "w": "Behind",
+     "start": 60.68000000000001,
+     "end": 61.26481012658228
+    },
+    {
+     "w": "the",
+     "start": 61.26481012658228,
+     "end": 61.59898734177216
+    },
+    {
+     "w": "numbers",
+     "start": 61.59898734177216,
+     "end": 62.2673417721519
+    },
+    {
+     "w": "were",
+     "start": 62.2673417721519,
+     "end": 62.685063291139244
+    },
+    {
+     "w": "young",
+     "start": 62.685063291139244,
+     "end": 63.18632911392405
+    },
+    {
+     "w": "soldiers,",
+     "start": 63.18632911392405,
+     "end": 64.02177215189874
+    },
+    {
+     "w": "and",
+     "start": 64.02177215189874,
+     "end": 64.35594936708861
+    },
+    {
+     "w": "French",
+     "start": 64.35594936708861,
+     "end": 64.9407594936709
+    },
+    {
+     "w": "families",
+     "start": 64.9407594936709,
+     "end": 65.6926582278481
+    },
+    {
+     "w": "caught",
+     "start": 65.6926582278481,
+     "end": 66.27746835443038
+    },
+    {
+     "w": "in",
+     "start": 66.27746835443038,
+     "end": 66.52810126582278
+    },
+    {
+     "w": "the",
+     "start": 66.52810126582278,
+     "end": 66.86227848101267
+    },
+    {
+     "w": "war.",
+     "start": 66.86227848101267,
+     "end": 67.28
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "text": "Over four thousand Allied dead are confirmed. German losses are estimated at four to nine thousand.",
+   "display": "Over four thousand Allied dead are confirmed. German losses are estimated at four to nine thousand.",
+   "startSec": 67.7,
+   "endSec": 76,
+   "words": [
+    {
+     "w": "Over",
+     "start": 67.78,
+     "end": 68.185
+    },
+    {
+     "w": "four",
+     "start": 68.185,
+     "end": 68.59
+    },
+    {
+     "w": "thousand",
+     "start": 68.59,
+     "end": 69.319
+    },
+    {
+     "w": "Allied",
+     "start": 69.319,
+     "end": 69.886
+    },
+    {
+     "w": "dead",
+     "start": 69.886,
+     "end": 70.291
+    },
+    {
+     "w": "are",
+     "start": 70.291,
+     "end": 70.615
+    },
+    {
+     "w": "confirmed.",
+     "start": 70.615,
+     "end": 71.506
+    },
+    {
+     "w": "German",
+     "start": 71.506,
+     "end": 72.073
+    },
+    {
+     "w": "losses",
+     "start": 72.073,
+     "end": 72.64
+    },
+    {
+     "w": "are",
+     "start": 72.64,
+     "end": 72.964
+    },
+    {
+     "w": "estimated",
+     "start": 72.964,
+     "end": 73.774
+    },
+    {
+     "w": "at",
+     "start": 73.774,
+     "end": 74.017
+    },
+    {
+     "w": "four",
+     "start": 74.017,
+     "end": 74.422
+    },
+    {
+     "w": "to",
+     "start": 74.422,
+     "end": 74.66499999999999
+    },
+    {
+     "w": "nine",
+     "start": 74.66499999999999,
+     "end": 75.07
+    },
+    {
+     "w": "thousand.",
+     "start": 75.07,
+     "end": 75.88
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "text": "Paris was liberated on August twenty-fifth. Within a year, the war in Europe was over.",
+   "display": "Paris was liberated on August twenty-fifth. Within a year, the war in Europe was over.",
+   "startSec": 76.30000000000001,
+   "endSec": 84.10000000000001,
+   "words": [
+    {
+     "w": "Paris",
+     "start": 76.38000000000001,
+     "end": 76.9041379310345
+    },
+    {
+     "w": "was",
+     "start": 76.9041379310345,
+     "end": 77.25356321839081
+    },
+    {
+     "w": "liberated",
+     "start": 77.25356321839081,
+     "end": 78.12712643678162
+    },
+    {
+     "w": "on",
+     "start": 78.12712643678162,
+     "end": 78.38919540229885
+    },
+    {
+     "w": "August",
+     "start": 78.38919540229885,
+     "end": 79.00068965517242
+    },
+    {
+     "w": "twenty-fifth.",
+     "start": 79.00068965517242,
+     "end": 80.22367816091955
+    },
+    {
+     "w": "Within",
+     "start": 80.22367816091955,
+     "end": 80.8351724137931
+    },
+    {
+     "w": "a",
+     "start": 80.8351724137931,
+     "end": 81.00988505747127
+    },
+    {
+     "w": "year,",
+     "start": 81.00988505747127,
+     "end": 81.53402298850575
+    },
+    {
+     "w": "the",
+     "start": 81.53402298850575,
+     "end": 81.88344827586208
+    },
+    {
+     "w": "war",
+     "start": 81.88344827586208,
+     "end": 82.23287356321839
+    },
+    {
+     "w": "in",
+     "start": 82.23287356321839,
+     "end": 82.49494252873563
+    },
+    {
+     "w": "Europe",
+     "start": 82.49494252873563,
+     "end": 83.1064367816092
+    },
+    {
+     "w": "was",
+     "start": 83.1064367816092,
+     "end": 83.45586206896552
+    },
+    {
+     "w": "over.",
+     "start": 83.45586206896552,
+     "end": 83.98
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "segment": "s01",
+   "component": "GlobeFocus",
+   "props": {
+    "kicker": "WORLD IN 90 · EPISODE 1",
+    "title": "D-DAY",
+    "subtitle": "6 JUNE 1944",
+    "focus": {
+     "lat": 49.4,
+     "lon": -0.9
+    },
+    "startLon": 70,
+    "zoomTo": 2.15,
+    "markers": [
+     {
+      "lat": 49.4,
+      "lon": -0.9,
+      "label": "NORMANDY"
+     }
+    ]
+   },
+   "sfx": [
+    "impact"
+   ],
+   "fromFrame": 0,
+   "durationFrames": 303
+  },
+  {
+   "index": 1,
+   "segment": "s02",
+   "component": "GlobeFocus",
+   "props": {
+    "kicker": "1940 → 1944",
+    "title": "OCCUPIED EUROPE",
+    "subtitle": "Four years under German occupation in the west",
+    "focus": {
+     "lat": 49,
+     "lon": 4
+    },
+    "startLon": 20,
+    "zoomTo": 1.7,
+    "markers": [
+     {
+      "lat": 51.5,
+      "lon": -0.12,
+      "label": "LONDON",
+      "dx": -3
+     },
+     {
+      "lat": 48.86,
+      "lon": 2.35,
+      "label": "PARIS"
+     },
+     {
+      "lat": 52.52,
+      "lon": 13.4,
+      "label": "BERLIN",
+      "dx": 3
+     }
+    ]
+   },
+   "sfx": [
+    "whoosh"
+   ],
+   "fromFrame": 303,
+   "durationFrames": 243
+  },
+  {
+   "index": 2,
+   "segment": "s03",
+   "component": "RegionMap",
+   "props": {
+    "kicker": "OPERATION FORTITUDE",
+    "title": "THE DECEPTION",
+    "center": {
+     "lat": 50.2,
+     "lon": 0.6
+    },
+    "halfWidthDeg": 4,
+    "tilt": 0.9,
+    "markers": [
+     {
+      "lat": 51.5,
+      "lon": -0.12,
+      "label": "LONDON"
+     },
+     {
+      "lat": 50.96,
+      "lon": 1.85,
+      "label": "CALAIS"
+     },
+     {
+      "lat": 49.18,
+      "lon": -0.37,
+      "label": "NORMANDY"
+     }
+    ],
+    "arrows": [
+     {
+      "from": {
+       "lat": 51.2,
+       "lon": 0.9
+      },
+      "to": {
+       "lat": 50.9,
+       "lon": 1.8
+      },
+      "label": "EXPECTED",
+      "style": "dashed",
+      "tone": "deception",
+      "delay": 0.15
+     },
+     {
+      "from": {
+       "lat": 50.55,
+       "lon": -1.1
+      },
+      "to": {
+       "lat": 49.4,
+       "lon": -0.6
+      },
+      "label": "ACTUAL",
+      "style": "solid",
+      "tone": "primary",
+      "delay": 0.55
+     }
+    ],
+    "mapNote": "Stylised map · coastlines only",
+    "dist": 19
+   },
+   "sfx": [
+    "whoosh",
+    "tick"
+   ],
+   "fromFrame": 546,
+   "durationFrames": 228
+  },
+  {
+   "index": 3,
+   "segment": "s04",
+   "component": "AtmosphereTimeline",
+   "props": {
+    "mood": "storm",
+    "kicker": "THE WEATHER GAMBLE",
+    "title": "ONE DAY'S DELAY",
+    "events": [
+     {
+      "date": "4 JUN",
+      "label": "Landing postponed 24 hours",
+      "at": 0.12
+     },
+     {
+      "date": "5 JUN",
+      "label": "Forecast: a brief break",
+      "at": 0.45
+     },
+     {
+      "date": "5 JUN",
+      "label": "Eisenhower orders: go",
+      "at": 0.78
+     }
+    ]
+   },
+   "sfx": [
+    "rain",
+    "whoosh"
+   ],
+   "fromFrame": 774,
+   "durationFrames": 288
+  },
+  {
+   "index": 4,
+   "segment": "s05",
+   "component": "RegionMap",
+   "props": {
+    "kicker": "NIGHT · 5–6 JUNE",
+    "title": "AIRBORNE ASSAULT",
+    "center": {
+     "lat": 49.35,
+     "lon": -1
+    },
+    "halfWidthDeg": 1.5,
+    "tilt": 0.55,
+    "night": true,
+    "paradrop": {
+     "count": 140,
+     "center": {
+      "lat": 49.38,
+      "lon": -1.25
+     },
+     "spread": 0.28
+    },
+    "stat": {
+     "value": 13000,
+     "prefix": "~",
+     "label": "PARATROOPERS",
+     "tag": "approx."
+    },
+    "mapNote": "Stylised map · drop zones approximate",
+    "dist": 14
+   },
+   "sfx": [
+    "plane"
+   ],
+   "fromFrame": 1062,
+   "durationFrames": 183
+  },
+  {
+   "index": 5,
+   "segment": "s06",
+   "component": "RegionMap",
+   "props": {
+    "kicker": "H-HOUR · DAWN",
+    "title": "FIVE BEACHES",
+    "center": {
+     "lat": 49.3,
+     "lon": -0.73
+    },
+    "halfWidthDeg": 1.15,
+    "tilt": 0.6,
+    "zones": [
+     {
+      "lat": 49.42,
+      "lon": -1.17,
+      "label": "UTAH",
+      "sub": "U.S.",
+      "tone": "us",
+      "delay": 0.1,
+      "level": 0
+     },
+     {
+      "lat": 49.37,
+      "lon": -0.86,
+      "label": "OMAHA",
+      "sub": "U.S.",
+      "tone": "us",
+      "delay": 0.25,
+      "level": 1
+     },
+     {
+      "lat": 49.34,
+      "lon": -0.58,
+      "label": "GOLD",
+      "sub": "BRITISH",
+      "tone": "uk",
+      "delay": 0.4,
+      "level": 2
+     },
+     {
+      "lat": 49.33,
+      "lon": -0.42,
+      "label": "JUNO",
+      "sub": "CANADIAN",
+      "tone": "ca",
+      "delay": 0.55,
+      "level": 0
+     },
+     {
+      "lat": 49.3,
+      "lon": -0.29,
+      "label": "SWORD",
+      "sub": "BRITISH",
+      "tone": "uk",
+      "delay": 0.7,
+      "level": 1
+     }
+    ],
+    "stat": {
+     "value": 156000,
+     "prefix": "156,000+",
+     "label": "ALLIED TROOPS, 6 JUNE",
+     "tag": "incl. airborne · sources vary",
+     "static": true
+    },
+    "mapNote": "Stylised map · beach positions approximate",
+    "dist": 17.5
+   },
+   "sfx": [
+    "tick",
+    "boom"
+   ],
+   "fromFrame": 1245,
+   "durationFrames": 303
+  },
+  {
+   "index": 6,
+   "segment": "s07",
+   "component": "AtmosphereTimeline",
+   "props": {
+    "mood": "dawn",
+    "terrain": true,
+    "kicker": "OMAHA BEACH",
+    "title": "THE HARDEST BEACH",
+    "events": [
+     {
+      "date": "06:30",
+      "label": "H-Hour: U.S. landings begin",
+      "at": 0.1
+     },
+     {
+      "date": "MORNING",
+      "label": "Troops pinned down at the shoreline",
+      "at": 0.45
+     },
+     {
+      "date": "EVENING",
+      "label": "A narrow foothold held",
+      "at": 0.8
+     }
+    ]
+   },
+   "sfx": [
+    "boom",
+    "whoosh"
+   ],
+   "fromFrame": 1548,
+   "durationFrames": 258
+  },
+  {
+   "index": 7,
+   "segment": "s08",
+   "component": "AtmosphereTimeline",
+   "props": {
+    "mood": "warm",
+    "kicker": "BEHIND THE NUMBERS",
+    "title": "PEOPLE, NOT STATISTICS",
+    "lines": [
+     {
+      "text": "Young soldiers, many in their first battle",
+      "at": 0.15
+     },
+     {
+      "text": "French families in the path of war",
+      "at": 0.55
+     }
+    ]
+   },
+   "sfx": [
+    "bell"
+   ],
+   "fromFrame": 1806,
+   "durationFrames": 213
+  },
+  {
+   "index": 8,
+   "segment": "s09",
+   "component": "StatBars",
+   "props": {
+    "kicker": "THE COST · 6 JUNE 1944",
+    "title": "LOSSES",
+    "bars": [
+     {
+      "label": "ALLIED DEAD",
+      "value": 4414,
+      "display": "≥ 4,400",
+      "tag": "confirmed",
+      "note": "Counts differ slightly by source (4,414 / 4,441)"
+     },
+     {
+      "label": "GERMAN LOSSES",
+      "value": 6500,
+      "rangeMin": 4000,
+      "rangeMax": 9000,
+      "display": "4,000 – 9,000",
+      "tag": "estimate",
+      "note": "Killed, wounded or missing"
+     }
+    ],
+    "max": 9500,
+    "footnote": "Estimates; records are incomplete"
+   },
+   "sfx": [
+    "tick",
+    "low"
+   ],
+   "fromFrame": 2019,
+   "durationFrames": 258
+  },
+  {
+   "index": 9,
+   "segment": "s10",
+   "component": "GlobeFocus",
+   "props": {
+    "kicker": "CONSEQUENCES",
+    "title": "THE WESTERN FRONT",
+    "focus": {
+     "lat": 49,
+     "lon": 2
+    },
+    "startLon": -2,
+    "zoomTo": 1.6,
+    "markers": [
+     {
+      "lat": 49.18,
+      "lon": -0.37,
+      "label": "NORMANDY",
+      "dx": -3.5
+     },
+     {
+      "lat": 48.86,
+      "lon": 2.35,
+      "label": "PARIS",
+      "dx": 3
+     }
+    ],
+    "timeline": [
+     {
+      "date": "6 JUN 1944",
+      "label": "Normandy landings",
+      "at": 0.05
+     },
+     {
+      "date": "25 AUG 1944",
+      "label": "Paris liberated",
+      "at": 0.4
+     },
+     {
+      "date": "8 MAY 1945",
+      "label": "VE Day: war in Europe ends",
+      "at": 0.75
+     }
+    ]
+   },
+   "sfx": [
+    "whoosh",
+    "bell"
+   ],
+   "fromFrame": 2277,
+   "durationFrames": 303
+  }
+ ],
+ "captions": [
+  {
+   "text": "June 6th,",
+   "start": 0.98,
+   "end": 1.8466666666666667,
+   "words": [
+    {
+     "w": "June",
+     "start": 0.98,
+     "end": 1.4133333333333333
+    },
+    {
+     "w": "6th,",
+     "start": 1.4133333333333333,
+     "end": 1.8466666666666667
+    }
+   ]
+  },
+  {
+   "text": "1944. Before dawn,",
+   "start": 1.8466666666666667,
+   "end": 3.4933333333333336,
+   "words": [
+    {
+     "w": "1944.",
+     "start": 1.8466666666666667,
+     "end": 2.366666666666667
+    },
+    {
+     "w": "Before",
+     "start": 2.366666666666667,
+     "end": 2.9733333333333336
+    },
+    {
+     "w": "dawn,",
+     "start": 2.9733333333333336,
+     "end": 3.4933333333333336
+    }
+   ]
+  },
+  {
+   "text": "the largest amphibious",
+   "start": 3.4933333333333336,
+   "end": 5.486666666666666,
+   "words": [
+    {
+     "w": "the",
+     "start": 3.4933333333333336,
+     "end": 3.8400000000000007
+    },
+    {
+     "w": "largest",
+     "start": 3.8400000000000007,
+     "end": 4.533333333333334
+    },
+    {
+     "w": "amphibious",
+     "start": 4.533333333333334,
+     "end": 5.486666666666666
+    }
+   ]
+  },
+  {
+   "text": "invasion in history begins",
+   "start": 5.486666666666666,
+   "end": 7.826666666666668,
+   "words": [
+    {
+     "w": "invasion",
+     "start": 5.486666666666666,
+     "end": 6.2666666666666675
+    },
+    {
+     "w": "in",
+     "start": 6.2666666666666675,
+     "end": 6.526666666666667
+    },
+    {
+     "w": "history",
+     "start": 6.526666666666667,
+     "end": 7.220000000000001
+    },
+    {
+     "w": "begins",
+     "start": 7.220000000000001,
+     "end": 7.826666666666668
+    }
+   ]
+  },
+  {
+   "text": "on the coast of",
+   "start": 7.826666666666668,
+   "end": 9.213333333333335,
+   "words": [
+    {
+     "w": "on",
+     "start": 7.826666666666668,
+     "end": 8.086666666666668
+    },
+    {
+     "w": "the",
+     "start": 8.086666666666668,
+     "end": 8.433333333333335
+    },
+    {
+     "w": "coast",
+     "start": 8.433333333333335,
+     "end": 8.953333333333335
+    },
+    {
+     "w": "of",
+     "start": 8.953333333333335,
+     "end": 9.213333333333335
+    }
+   ]
+  },
+  {
+   "text": "Normandy.",
+   "start": 9.213333333333335,
+   "end": 10.430000000000001,
+   "words": [
+    {
+     "w": "Normandy.",
+     "start": 9.213333333333335,
+     "end": 10.080000000000002
+    }
+   ]
+  },
+  {
+   "text": "For four years,",
+   "start": 10.580000000000002,
+   "end": 11.833608247422681,
+   "words": [
+    {
+     "w": "For",
+     "start": 10.580000000000002,
+     "end": 10.893402061855673
+    },
+    {
+     "w": "four",
+     "start": 10.893402061855673,
+     "end": 11.285154639175259
+    },
+    {
+     "w": "years,",
+     "start": 11.285154639175259,
+     "end": 11.833608247422681
+    }
+   ]
+  },
+  {
+   "text": "Germany had occupied",
+   "start": 11.833608247422681,
+   "end": 13.47896907216495,
+   "words": [
+    {
+     "w": "Germany",
+     "start": 11.833608247422681,
+     "end": 12.460412371134023
+    },
+    {
+     "w": "had",
+     "start": 12.460412371134023,
+     "end": 12.773814432989692
+    },
+    {
+     "w": "occupied",
+     "start": 12.773814432989692,
+     "end": 13.47896907216495
+    }
+   ]
+  },
+  {
+   "text": "Western Europe.",
+   "start": 13.47896907216495,
+   "end": 14.73257731958763,
+   "words": [
+    {
+     "w": "Western",
+     "start": 13.47896907216495,
+     "end": 14.105773195876289
+    },
+    {
+     "w": "Europe.",
+     "start": 14.105773195876289,
+     "end": 14.73257731958763
+    }
+   ]
+  },
+  {
+   "text": "Operation Overlord aimed",
+   "start": 14.73257731958763,
+   "end": 16.69134020618557,
+   "words": [
+    {
+     "w": "Operation",
+     "start": 14.73257731958763,
+     "end": 15.516082474226804
+    },
+    {
+     "w": "Overlord",
+     "start": 15.516082474226804,
+     "end": 16.22123711340206
+    },
+    {
+     "w": "aimed",
+     "start": 16.22123711340206,
+     "end": 16.69134020618557
+    }
+   ]
+  },
+  {
+   "text": "to break its hold.",
+   "start": 16.69134020618557,
+   "end": 18.53,
+   "words": [
+    {
+     "w": "to",
+     "start": 16.69134020618557,
+     "end": 16.92639175257732
+    },
+    {
+     "w": "break",
+     "start": 16.92639175257732,
+     "end": 17.396494845360824
+    },
+    {
+     "w": "its",
+     "start": 17.396494845360824,
+     "end": 17.709896907216496
+    },
+    {
+     "w": "hold.",
+     "start": 17.709896907216496,
+     "end": 18.18
+    }
+   ]
+  },
+  {
+   "text": "Operation Fortitude,",
+   "start": 18.68,
+   "end": 20.113653846153845,
+   "words": [
+    {
+     "w": "Operation",
+     "start": 18.68,
+     "end": 19.362692307692306
+    },
+    {
+     "w": "Fortitude,",
+     "start": 19.362692307692306,
+     "end": 20.113653846153845
+    }
+   ]
+  },
+  {
+   "text": "a deception campaign,",
+   "start": 20.113653846153845,
+   "end": 21.615576923076922,
+   "words": [
+    {
+     "w": "a",
+     "start": 20.113653846153845,
+     "end": 20.25019230769231
+    },
+    {
+     "w": "deception",
+     "start": 20.25019230769231,
+     "end": 20.932884615384616
+    },
+    {
+     "w": "campaign,",
+     "start": 20.932884615384616,
+     "end": 21.615576923076922
+    }
+   ]
+  },
+  {
+   "text": "pointed Germany toward",
+   "start": 21.615576923076922,
+   "end": 23.185769230769232,
+   "words": [
+    {
+     "w": "pointed",
+     "start": 21.615576923076922,
+     "end": 22.16173076923077
+    },
+    {
+     "w": "Germany",
+     "start": 22.16173076923077,
+     "end": 22.707884615384614
+    },
+    {
+     "w": "toward",
+     "start": 22.707884615384614,
+     "end": 23.185769230769232
+    }
+   ]
+  },
+  {
+   "text": "Calais. The real target",
+   "start": 23.185769230769232,
+   "end": 24.82423076923077,
+   "words": [
+    {
+     "w": "Calais.",
+     "start": 23.185769230769232,
+     "end": 23.731923076923078
+    },
+    {
+     "w": "The",
+     "start": 23.731923076923078,
+     "end": 24.005000000000003
+    },
+    {
+     "w": "real",
+     "start": 24.005000000000003,
+     "end": 24.346346153846156
+    },
+    {
+     "w": "target",
+     "start": 24.346346153846156,
+     "end": 24.82423076923077
+    }
+   ]
+  },
+  {
+   "text": "was Normandy.",
+   "start": 24.82423076923077,
+   "end": 26.130000000000003,
+   "words": [
+    {
+     "w": "was",
+     "start": 24.82423076923077,
+     "end": 25.097307692307695
+    },
+    {
+     "w": "Normandy.",
+     "start": 25.097307692307695,
+     "end": 25.78
+    }
+   ]
+  },
+  {
+   "text": "Storms delayed the landing",
+   "start": 26.28,
+   "end": 28.688823529411767,
+   "words": [
+    {
+     "w": "Storms",
+     "start": 26.28,
+     "end": 26.90450980392157
+    },
+    {
+     "w": "delayed",
+     "start": 26.90450980392157,
+     "end": 27.61823529411765
+    },
+    {
+     "w": "the",
+     "start": 27.61823529411765,
+     "end": 27.975098039215688
+    },
+    {
+     "w": "landing",
+     "start": 27.975098039215688,
+     "end": 28.688823529411767
+    }
+   ]
+  },
+  {
+   "text": "by a day.",
+   "start": 28.688823529411767,
+   "end": 29.580980392156864,
+   "words": [
+    {
+     "w": "by",
+     "start": 28.688823529411767,
+     "end": 28.956470588235295
+    },
+    {
+     "w": "a",
+     "start": 28.956470588235295,
+     "end": 29.134901960784315
+    },
+    {
+     "w": "day.",
+     "start": 29.134901960784315,
+     "end": 29.580980392156864
+    }
+   ]
+  },
+  {
+   "text": "Then a forecast promised",
+   "start": 29.580980392156864,
+   "end": 31.81137254901961,
+   "words": [
+    {
+     "w": "Then",
+     "start": 29.580980392156864,
+     "end": 30.027058823529412
+    },
+    {
+     "w": "a",
+     "start": 30.027058823529412,
+     "end": 30.205490196078433
+    },
+    {
+     "w": "forecast",
+     "start": 30.205490196078433,
+     "end": 31.008431372549023
+    },
+    {
+     "w": "promised",
+     "start": 31.008431372549023,
+     "end": 31.81137254901961
+    }
+   ]
+  },
+  {
+   "text": "a break,",
+   "start": 31.81137254901961,
+   "end": 32.6143137254902,
+   "words": [
+    {
+     "w": "a",
+     "start": 31.81137254901961,
+     "end": 31.98980392156863
+    },
+    {
+     "w": "break,",
+     "start": 31.98980392156863,
+     "end": 32.6143137254902
+    }
+   ]
+  },
+  {
+   "text": "and Eisenhower gave the",
+   "start": 32.6143137254902,
+   "end": 34.75549019607843,
+   "words": [
+    {
+     "w": "and",
+     "start": 32.6143137254902,
+     "end": 32.97117647058824
+    },
+    {
+     "w": "Eisenhower",
+     "start": 32.97117647058824,
+     "end": 33.952549019607844
+    },
+    {
+     "w": "gave",
+     "start": 33.952549019607844,
+     "end": 34.39862745098039
+    },
+    {
+     "w": "the",
+     "start": 34.39862745098039,
+     "end": 34.75549019607843
+    }
+   ]
+  },
+  {
+   "text": "order.",
+   "start": 34.75549019607843,
+   "end": 35.730000000000004,
+   "words": [
+    {
+     "w": "order.",
+     "start": 34.75549019607843,
+     "end": 35.38
+    }
+   ]
+  },
+  {
+   "text": "In the night,",
+   "start": 35.88,
+   "end": 36.88512820512821,
+   "words": [
+    {
+     "w": "In",
+     "start": 35.88,
+     "end": 36.09538461538462
+    },
+    {
+     "w": "the",
+     "start": 36.09538461538462,
+     "end": 36.3825641025641
+    },
+    {
+     "w": "night,",
+     "start": 36.3825641025641,
+     "end": 36.88512820512821
+    }
+   ]
+  },
+  {
+   "text": "some thirteen thousand",
+   "start": 36.88512820512821,
+   "end": 38.53641025641026,
+   "words": [
+    {
+     "w": "some",
+     "start": 36.88512820512821,
+     "end": 37.24410256410257
+    },
+    {
+     "w": "thirteen",
+     "start": 37.24410256410257,
+     "end": 37.89025641025641
+    },
+    {
+     "w": "thousand",
+     "start": 37.89025641025641,
+     "end": 38.53641025641026
+    }
+   ]
+  },
+  {
+   "text": "paratroopers dropped",
+   "start": 38.53641025641026,
+   "end": 40.044102564102566,
+   "words": [
+    {
+     "w": "paratroopers",
+     "start": 38.53641025641026,
+     "end": 39.469743589743594
+    },
+    {
+     "w": "dropped",
+     "start": 39.469743589743594,
+     "end": 40.044102564102566
+    }
+   ]
+  },
+  {
+   "text": "behind enemy lines.",
+   "start": 40.044102564102566,
+   "end": 41.830000000000005,
+   "words": [
+    {
+     "w": "behind",
+     "start": 40.044102564102566,
+     "end": 40.54666666666667
+    },
+    {
+     "w": "enemy",
+     "start": 40.54666666666667,
+     "end": 40.9774358974359
+    },
+    {
+     "w": "lines.",
+     "start": 40.9774358974359,
+     "end": 41.480000000000004
+    }
+   ]
+  },
+  {
+   "text": "At dawn,",
+   "start": 41.980000000000004,
+   "end": 42.73789473684211,
+   "words": [
+    {
+     "w": "At",
+     "start": 41.980000000000004,
+     "end": 42.23263157894737
+    },
+    {
+     "w": "dawn,",
+     "start": 42.23263157894737,
+     "end": 42.73789473684211
+    }
+   ]
+  },
+  {
+   "text": "five beaches:",
+   "start": 42.73789473684211,
+   "end": 43.916842105263164,
+   "words": [
+    {
+     "w": "five",
+     "start": 42.73789473684211,
+     "end": 43.15894736842106
+    },
+    {
+     "w": "beaches:",
+     "start": 43.15894736842106,
+     "end": 43.916842105263164
+    }
+   ]
+  },
+  {
+   "text": "Utah, Omaha,",
+   "start": 43.916842105263164,
+   "end": 45.01157894736843,
+   "words": [
+    {
+     "w": "Utah,",
+     "start": 43.916842105263164,
+     "end": 44.4221052631579
+    },
+    {
+     "w": "Omaha,",
+     "start": 44.4221052631579,
+     "end": 45.01157894736843
+    }
+   ]
+  },
+  {
+   "text": "Gold, Juno and Sword.",
+   "start": 45.01157894736843,
+   "end": 46.864210526315794,
+   "words": [
+    {
+     "w": "Gold,",
+     "start": 45.01157894736843,
+     "end": 45.516842105263166
+    },
+    {
+     "w": "Juno",
+     "start": 45.516842105263166,
+     "end": 45.93789473684211
+    },
+    {
+     "w": "and",
+     "start": 45.93789473684211,
+     "end": 46.27473684210527
+    },
+    {
+     "w": "Sword.",
+     "start": 46.27473684210527,
+     "end": 46.864210526315794
+    }
+   ]
+  },
+  {
+   "text": "Over one hundred fifty",
+   "start": 46.864210526315794,
+   "end": 48.801052631578955,
+   "words": [
+    {
+     "w": "Over",
+     "start": 46.864210526315794,
+     "end": 47.28526315789474
+    },
+    {
+     "w": "one",
+     "start": 47.28526315789474,
+     "end": 47.6221052631579
+    },
+    {
+     "w": "hundred",
+     "start": 47.6221052631579,
+     "end": 48.295789473684216
+    },
+    {
+     "w": "fifty",
+     "start": 48.295789473684216,
+     "end": 48.801052631578955
+    }
+   ]
+  },
+  {
+   "text": "thousand troops landed",
+   "start": 48.801052631578955,
+   "end": 50.73789473684211,
+   "words": [
+    {
+     "w": "thousand",
+     "start": 48.801052631578955,
+     "end": 49.55894736842106
+    },
+    {
+     "w": "troops",
+     "start": 49.55894736842106,
+     "end": 50.14842105263158
+    },
+    {
+     "w": "landed",
+     "start": 50.14842105263158,
+     "end": 50.73789473684211
+    }
+   ]
+  },
+  {
+   "text": "that day.",
+   "start": 50.73789473684211,
+   "end": 51.93000000000001,
+   "words": [
+    {
+     "w": "that",
+     "start": 50.73789473684211,
+     "end": 51.15894736842105
+    },
+    {
+     "w": "day.",
+     "start": 51.15894736842105,
+     "end": 51.580000000000005
+    }
+   ]
+  },
+  {
+   "text": "Omaha was the hardest.",
+   "start": 52.080000000000005,
+   "end": 54.127252747252754,
+   "words": [
+    {
+     "w": "Omaha",
+     "start": 52.080000000000005,
+     "end": 52.61406593406594
+    },
+    {
+     "w": "was",
+     "start": 52.61406593406594,
+     "end": 52.970109890109896
+    },
+    {
+     "w": "the",
+     "start": 52.970109890109896,
+     "end": 53.32615384615385
+    },
+    {
+     "w": "hardest.",
+     "start": 53.32615384615385,
+     "end": 54.127252747252754
+    }
+   ]
+  },
+  {
+   "text": "Heavy fire pinned troops",
+   "start": 54.127252747252754,
+   "end": 56.352527472527484,
+   "words": [
+    {
+     "w": "Heavy",
+     "start": 54.127252747252754,
+     "end": 54.66131868131869
+    },
+    {
+     "w": "fire",
+     "start": 54.66131868131869,
+     "end": 55.10637362637364
+    },
+    {
+     "w": "pinned",
+     "start": 55.10637362637364,
+     "end": 55.72945054945056
+    },
+    {
+     "w": "troops",
+     "start": 55.72945054945056,
+     "end": 56.352527472527484
+    }
+   ]
+  },
+  {
+   "text": "down, but by evening",
+   "start": 56.352527472527484,
+   "end": 58.22175824175825,
+   "words": [
+    {
+     "w": "down,",
+     "start": 56.352527472527484,
+     "end": 56.88659340659342
+    },
+    {
+     "w": "but",
+     "start": 56.88659340659342,
+     "end": 57.242637362637375
+    },
+    {
+     "w": "by",
+     "start": 57.242637362637375,
+     "end": 57.50967032967034
+    },
+    {
+     "w": "evening",
+     "start": 57.50967032967034,
+     "end": 58.22175824175825
+    }
+   ]
+  },
+  {
+   "text": "they held a foothold.",
+   "start": 58.22175824175825,
+   "end": 60.530000000000015,
+   "words": [
+    {
+     "w": "they",
+     "start": 58.22175824175825,
+     "end": 58.6668131868132
+    },
+    {
+     "w": "held",
+     "start": 58.6668131868132,
+     "end": 59.11186813186814
+    },
+    {
+     "w": "a",
+     "start": 59.11186813186814,
+     "end": 59.28989010989012
+    },
+    {
+     "w": "foothold.",
+     "start": 59.28989010989012,
+     "end": 60.180000000000014
+    }
+   ]
+  },
+  {
+   "text": "Behind the numbers were",
+   "start": 60.68000000000001,
+   "end": 62.685063291139244,
+   "words": [
+    {
+     "w": "Behind",
+     "start": 60.68000000000001,
+     "end": 61.26481012658228
+    },
+    {
+     "w": "the",
+     "start": 61.26481012658228,
+     "end": 61.59898734177216
+    },
+    {
+     "w": "numbers",
+     "start": 61.59898734177216,
+     "end": 62.2673417721519
+    },
+    {
+     "w": "were",
+     "start": 62.2673417721519,
+     "end": 62.685063291139244
+    }
+   ]
+  },
+  {
+   "text": "young soldiers,",
+   "start": 62.685063291139244,
+   "end": 64.02177215189874,
+   "words": [
+    {
+     "w": "young",
+     "start": 62.685063291139244,
+     "end": 63.18632911392405
+    },
+    {
+     "w": "soldiers,",
+     "start": 63.18632911392405,
+     "end": 64.02177215189874
+    }
+   ]
+  },
+  {
+   "text": "and French families caught",
+   "start": 64.02177215189874,
+   "end": 66.27746835443038,
+   "words": [
+    {
+     "w": "and",
+     "start": 64.02177215189874,
+     "end": 64.35594936708861
+    },
+    {
+     "w": "French",
+     "start": 64.35594936708861,
+     "end": 64.9407594936709
+    },
+    {
+     "w": "families",
+     "start": 64.9407594936709,
+     "end": 65.6926582278481
+    },
+    {
+     "w": "caught",
+     "start": 65.6926582278481,
+     "end": 66.27746835443038
+    }
+   ]
+  },
+  {
+   "text": "in the war.",
+   "start": 66.27746835443038,
+   "end": 67.63,
+   "words": [
+    {
+     "w": "in",
+     "start": 66.27746835443038,
+     "end": 66.52810126582278
+    },
+    {
+     "w": "the",
+     "start": 66.52810126582278,
+     "end": 66.86227848101267
+    },
+    {
+     "w": "war.",
+     "start": 66.86227848101267,
+     "end": 67.28
+    }
+   ]
+  },
+  {
+   "text": "Over four thousand Allied",
+   "start": 67.78,
+   "end": 69.886,
+   "words": [
+    {
+     "w": "Over",
+     "start": 67.78,
+     "end": 68.185
+    },
+    {
+     "w": "four",
+     "start": 68.185,
+     "end": 68.59
+    },
+    {
+     "w": "thousand",
+     "start": 68.59,
+     "end": 69.319
+    },
+    {
+     "w": "Allied",
+     "start": 69.319,
+     "end": 69.886
+    }
+   ]
+  },
+  {
+   "text": "dead are confirmed.",
+   "start": 69.886,
+   "end": 71.506,
+   "words": [
+    {
+     "w": "dead",
+     "start": 69.886,
+     "end": 70.291
+    },
+    {
+     "w": "are",
+     "start": 70.291,
+     "end": 70.615
+    },
+    {
+     "w": "confirmed.",
+     "start": 70.615,
+     "end": 71.506
+    }
+   ]
+  },
+  {
+   "text": "German losses are",
+   "start": 71.506,
+   "end": 72.964,
+   "words": [
+    {
+     "w": "German",
+     "start": 71.506,
+     "end": 72.073
+    },
+    {
+     "w": "losses",
+     "start": 72.073,
+     "end": 72.64
+    },
+    {
+     "w": "are",
+     "start": 72.64,
+     "end": 72.964
+    }
+   ]
+  },
+  {
+   "text": "estimated at four to",
+   "start": 72.964,
+   "end": 74.66499999999999,
+   "words": [
+    {
+     "w": "estimated",
+     "start": 72.964,
+     "end": 73.774
+    },
+    {
+     "w": "at",
+     "start": 73.774,
+     "end": 74.017
+    },
+    {
+     "w": "four",
+     "start": 74.017,
+     "end": 74.422
+    },
+    {
+     "w": "to",
+     "start": 74.422,
+     "end": 74.66499999999999
+    }
+   ]
+  },
+  {
+   "text": "nine thousand.",
+   "start": 74.66499999999999,
+   "end": 76.22999999999999,
+   "words": [
+    {
+     "w": "nine",
+     "start": 74.66499999999999,
+     "end": 75.07
+    },
+    {
+     "w": "thousand.",
+     "start": 75.07,
+     "end": 75.88
+    }
+   ]
+  },
+  {
+   "text": "Paris was liberated on",
+   "start": 76.38000000000001,
+   "end": 78.38919540229885,
+   "words": [
+    {
+     "w": "Paris",
+     "start": 76.38000000000001,
+     "end": 76.9041379310345
+    },
+    {
+     "w": "was",
+     "start": 76.9041379310345,
+     "end": 77.25356321839081
+    },
+    {
+     "w": "liberated",
+     "start": 77.25356321839081,
+     "end": 78.12712643678162
+    },
+    {
+     "w": "on",
+     "start": 78.12712643678162,
+     "end": 78.38919540229885
+    }
+   ]
+  },
+  {
+   "text": "August twenty-fifth.",
+   "start": 78.38919540229885,
+   "end": 80.22367816091955,
+   "words": [
+    {
+     "w": "August",
+     "start": 78.38919540229885,
+     "end": 79.00068965517242
+    },
+    {
+     "w": "twenty-fifth.",
+     "start": 79.00068965517242,
+     "end": 80.22367816091955
+    }
+   ]
+  },
+  {
+   "text": "Within a year,",
+   "start": 80.22367816091955,
+   "end": 81.53402298850575,
+   "words": [
+    {
+     "w": "Within",
+     "start": 80.22367816091955,
+     "end": 80.8351724137931
+    },
+    {
+     "w": "a",
+     "start": 80.8351724137931,
+     "end": 81.00988505747127
+    },
+    {
+     "w": "year,",
+     "start": 81.00988505747127,
+     "end": 81.53402298850575
+    }
+   ]
+  },
+  {
+   "text": "the war in Europe",
+   "start": 81.53402298850575,
+   "end": 83.1064367816092,
+   "words": [
+    {
+     "w": "the",
+     "start": 81.53402298850575,
+     "end": 81.88344827586208
+    },
+    {
+     "w": "war",
+     "start": 81.88344827586208,
+     "end": 82.23287356321839
+    },
+    {
+     "w": "in",
+     "start": 82.23287356321839,
+     "end": 82.49494252873563
+    },
+    {
+     "w": "Europe",
+     "start": 82.49494252873563,
+     "end": 83.1064367816092
+    }
+   ]
+  },
+  {
+   "text": "was over.",
+   "start": 83.1064367816092,
+   "end": 83.98,
+   "words": [
+    {
+     "w": "was",
+     "start": 83.1064367816092,
+     "end": 83.45586206896552
+    },
+    {
+     "w": "over.",
+     "start": 83.45586206896552,
+     "end": 83.98
+    }
+   ]
+  }
+ ],
+ "endCard": {
+  "fromFrame": 2580,
+  "durationFrames": 120,
+  "title": "WORLD IN 90",
+  "tagline": "History in ninety seconds.",
+  "footer": "Sources & fact-check notes in description"
+ },
+ "sfxCues": [
+  {
+   "t": 0,
+   "name": "impact",
+   "scene": 0
+  },
+  {
+   "t": 10.1,
+   "name": "whoosh",
+   "scene": 1
+  },
+  {
+   "t": 18.2,
+   "name": "whoosh",
+   "scene": 2
+  },
+  {
+   "t": 19.099999999999998,
+   "name": "tick",
+   "scene": 2
+  },
+  {
+   "t": 25.8,
+   "name": "rain",
+   "scene": 3
+  },
+  {
+   "t": 26.7,
+   "name": "whoosh",
+   "scene": 3
+  },
+  {
+   "t": 35.4,
+   "name": "plane",
+   "scene": 4
+  },
+  {
+   "t": 41.5,
+   "name": "tick",
+   "scene": 5
+  },
+  {
+   "t": 42.4,
+   "name": "boom",
+   "scene": 5
+  },
+  {
+   "t": 51.6,
+   "name": "boom",
+   "scene": 6
+  },
+  {
+   "t": 52.5,
+   "name": "whoosh",
+   "scene": 6
+  },
+  {
+   "t": 60.2,
+   "name": "bell",
+   "scene": 7
+  },
+  {
+   "t": 67.3,
+   "name": "tick",
+   "scene": 8
+  },
+  {
+   "t": 68.2,
+   "name": "low",
+   "scene": 8
+  },
+  {
+   "t": 75.9,
+   "name": "whoosh",
+   "scene": 9
+  },
+  {
+   "t": 76.80000000000001,
+   "name": "bell",
+   "scene": 9
+  }
+ ],
+ "hasNarration": false
+}
