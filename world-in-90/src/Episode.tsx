@@ -31,7 +31,7 @@ export const Episode: React.FC<{ resolved: Resolved; audioFile?: string; thumb?:
         );
       })}
       <Sequence from={r.endCard.fromFrame - XF} durationInFrames={r.endCard.durationFrames + XF} name="End card">
-        <FadeWrap dur={r.endCard.durationFrames + XF} last><EndCard title={r.endCard.title} tagline={r.endCard.tagline} footer={r.endCard.footer} /></FadeWrap>
+        <FadeWrap dur={r.endCard.durationFrames + XF} last><EndCard title={r.endCard.title} tagline={r.endCard.tagline} footer={r.endCard.footer} globe={(r.endCard as any).globe} /></FadeWrap>
       </Sequence>
       <Post />
       {!thumb && <Hud r={r} />}

@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { globeTexture, spherePos } from "../engine/geo";
-import { Label, Pulse, Stars } from "../components/three";
+import { Label, Pulse, Stars, dotTex } from "../components/three";
 import { TitleBlock, TimelineRail } from "../components/overlays";
 import { ease, easeOut } from "../theme";
 
@@ -19,7 +19,7 @@ const AtmosphereShell: React.FC = () => (
   </mesh>
 );
 
-export const GlobeCore: React.FC<{ frame: number; lat: number; lon: number; dist: number; markers?: { lat: number; lon: number; label: string; dx?: number; dy?: number }[]; y?: number; markerFade?: number }> = ({ frame, lat, lon, dist, markers = [], y = 0, markerFade = 1 }) => {
+export const GlobeCore: React.FC<{ frame: number; lat: number; lon: number; dist: number; markers?: { lat: number; lon: number; label: string; dx?: number; dy?: number }[]; y?: number; markerFade?: number; glow?: { lat: number; lon: number; amount: number } }> = ({ frame, lat, lon, dist, markers = [], y = 0, markerFade = 1, glow }) => {
   const tex = React.useMemo(() => globeTexture(), []);
   return (
     <>
@@ -35,6 +35,8 @@ export const GlobeCore: React.FC<{ frame: number; lat: number; lon: number; dist
               <sphereGeometry args={[1, 96, 96]} />
               <meshStandardMaterial map={tex} emissiveMap={tex} emissive="#ffffff" emissiveIntensity={0.28} roughness={0.95} metalness={0} />
             </mesh>
+            {glow && glow.amount > 0 && (() => { const gp = spherePos(glow.lat, glow.lon, 1.02); return (
+              <sprite position={gp} scale={[0.95, 0.95, 1]}><spriteMaterial map={dotTex()} color="#ffbf66" transparent opacity={glow.amount * (0.55 + 0.12 * Math.sin(frame / 14))} depthTest={false} blending={THREE.AdditiveBlending} /></sprite>); })()}
             {markers.map((m, i) => {
               const p = spherePos(m.lat, m.lon, 1.004);
               const lp = spherePos(m.lat, m.lon, 1.0 + 0.06 * dist / 2);
@@ -66,9 +68,9 @@ export const GlobeFocus: React.FC<{ props: any }> = ({ props }) => {
   return (
     <AbsoluteFill>
       <ThreeCanvas width={width} height={height} camera={{ fov: 40, position: [0, 0, dist], near: 0.05, far: 100 }}>
-        <GlobeCore frame={frame} lat={lat} lon={lon} dist={dist} markers={props.markers} y={hasTL ? 0.0 : -0.1 * (dist - 1)} markerFade={ease((p - 0.15) / 0.2)} />
+        <GlobeCore frame={frame} lat={lat} lon={lon} dist={dist} markers={props.markers} y={hasTL ? 0.0 : -0.1 * (dist - 1)} markerFade={ease((p - 0.15) / 0.2)} glow={props.glow ? { ...props.glow, amount: ease((p - 0.1) / 0.4) } : undefined} />
       </ThreeCanvas>
-      <TitleBlock kicker={props.kicker} title={props.title} subtitle={props.subtitle} big={props.big ?? props.title === "D-DAY"} />
+      <TitleBlock kicker={props.kicker} title={props.title} subtitle={props.subtitle} big={props.big} titleSize={props.titleSize} />
       {hasTL && <TimelineRail events={props.timeline} top={930} />}
     </AbsoluteFill>
   );

@@ -11,15 +11,6 @@
       "via": "search listing only; page not directly fetched (host blocked in sandbox)"
     },
     {
-      "id": "nww2m-weather",
-      "title": "Pressure: The D-Day Weather Forecast Story",
-      "publisher": "The National WWII Museum",
-      "type": "museum",
-      "url": "https://www.nationalww2museum.org/war/articles/pressure-d-day-weather-forecast-story",
-      "accessed": "2026-11-28",
-      "via": "search listing only"
-    },
-    {
       "id": "iwm-weather",
       "title": "How D-Day was delayed by a weather forecast",
       "publisher": "Imperial War Museums",
@@ -27,24 +18,6 @@
       "url": "https://www.iwm.org.uk/history/second-world-war/d-day/how-d-day-was-delayed-by-a-weather-forecast",
       "accessed": "2026-11-28",
       "via": "search listing only"
-    },
-    {
-      "id": "natarchives-stagg",
-      "title": "James Stagg: the weatherman who turned the tide of D-Day",
-      "publisher": "The National Archives (UK)",
-      "type": "archive",
-      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/james-stagg-the-weatherman-who-turned-the-tide-of-d-day/",
-      "accessed": "2026-11-28",
-      "via": "search summary"
-    },
-    {
-      "id": "cwgc-casualties",
-      "title": "D-Day casualties in numbers",
-      "publisher": "Commonwealth War Graves Commission",
-      "type": "official institution",
-      "url": "https://admin.cwgc.org/our-work/blog/d-day-casualties-in-numbers/",
-      "accessed": "2026-11-28",
-      "via": "search summary"
     },
     {
       "id": "britannica-dday",
@@ -74,15 +47,6 @@
       "via": "search summary"
     },
     {
-      "id": "history-casualties",
-      "title": "D-Day casualties and deaths of the Allies",
-      "publisher": "HISTORY.com",
-      "type": "secondary",
-      "url": "https://www.history.com/articles/d-day-casualties-deaths-allies",
-      "accessed": "2026-11-28",
-      "via": "search summary"
-    },
-    {
       "id": "cnn-fast-facts",
       "title": "D-Day Fast Facts",
       "publisher": "CNN",
@@ -99,15 +63,6 @@
       "url": "https://warhistoryonline.com/msn/how-many-civilians-lost-their-lives-during-the-allied-invasion-of-normandy.html",
       "accessed": "2026-11-28",
       "via": "search summary; used only to show the range is disputed"
-    },
-    {
-      "id": "fortitude-source",
-      "title": "Parachuting dummies and inflatable tanks (D-Day deception)",
-      "publisher": "Imperial War Museums",
-      "type": "museum",
-      "url": "https://www.iwm.org.uk/history/second-world-war/d-day/parachuting-dummies-and-inflatable-tanks",
-      "accessed": "2026-11-28",
-      "via": "search listing; corroborated by Britannica 'Operation Fortitude' and English Heritage (Dover Castle) summaries"
     },
     {
       "id": "land-data",
@@ -137,13 +92,58 @@
       "via": "search summary"
     },
     {
-      "id": "britannica-fortitude",
-      "title": "Operation Fortitude",
-      "publisher": "Encyclopaedia Britannica",
-      "type": "reference",
-      "url": "https://www.britannica.com/event/Operation-Fortitude",
+      "id": "iwm-sea",
+      "title": "How D-Day was fought from the sea",
+      "publisher": "Imperial War Museums",
+      "type": "museum",
+      "url": "https://www.iwm.org.uk/history/second-world-war/d-day/how-d-day-was-fought-from-the-sea",
       "accessed": "2026-11-28",
-      "via": "search listing (britannica.com print article)"
+      "via": "search listing/summary; page not directly fetched"
+    },
+    {
+      "id": "iwm-air",
+      "title": "How D-Day was fought from the air",
+      "publisher": "Imperial War Museums",
+      "type": "museum",
+      "url": "https://www.iwm.org.uk/history/second-world-war/d-day/how-d-day-was-fought-from-the-air",
+      "accessed": "2026-11-28",
+      "via": "search listing/summary; page not directly fetched"
+    },
+    {
+      "id": "canada-air",
+      "title": "D-Day and air power",
+      "publisher": "Government of Canada (National Defence, RCAF)",
+      "type": "official institution",
+      "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/rcaf/2020/06/d-day-and-air-power.html",
+      "accessed": "2026-11-28",
+      "via": "search listing/summary; page not directly fetched"
+    },
+    {
+      "id": "airuniv-airpower",
+      "title": "Key to success: Allied airpower at Normandy",
+      "publisher": "Air University (U.S. Air Force)",
+      "type": "official institution",
+      "url": "https://www.airuniversity.af.edu/News/Display/Article/1859844/key-to-success-allied-airpower-at-normandy/",
+      "accessed": "2026-11-28",
+      "via": "search listing/summary; page not directly fetched"
+    },
+    {
+      "id": "cwgc-navy",
+      "title": "Legacy of liberation: the Royal Navy on D-Day",
+      "publisher": "Commonwealth War Graves Commission",
+      "type": "official institution",
+      "url": "https://admin.cwgc.org/our-work/blog/legacy-of-liberation-the-royal-navy-d-day/",
+      "accessed": "2026-11-28",
+      "via": "search listing/summary; page not directly fetched"
+    },
+    {
+      "id": "itv-numbers",
+      "title": "D-Day in numbers",
+      "publisher": "ITV News",
+      "type": "secondary",
+      "url": "https://itv.com/news/2014-06-06/d-day-in-numbers-the-remarkable-statistics-behind-the-largest-seaborne-invasion-in-history",
+      "accessed": "2026-11-28",
+      "via": "search listing/summary; page not directly fetched"
     }
   ],
   "factCheck": [
@@ -158,27 +158,18 @@
       ]
     },
     {
-      "id": "f-largest",
-      "claim": "It is described as the largest amphibious invasion in history.",
+      "id": "f-large",
+      "claim": "D-Day is characterised as one of the largest (often 'the largest') amphibious invasions in history.",
       "status": "confirmed",
       "sources": [
         "britannica-dday",
         "history-dday-facts"
       ],
-      "note": "Standard characterisation by multiple reference works."
-    },
-    {
-      "id": "f-occupation",
-      "claim": "Germany had occupied much of Western Europe (France from 1940) for roughly four years by 1944.",
-      "status": "confirmed",
-      "sources": [
-        "britannica-dday"
-      ],
-      "note": "France fell June 1940; 'four years' is approximate."
+      "note": "Script uses the softer 'one of the largest military operations in history'."
     },
     {
       "id": "f-overlord",
-      "claim": "The invasion was Operation Overlord (landing phase: Neptune), under Supreme Commander Dwight D. Eisenhower.",
+      "claim": "The invasion was part of Operation Overlord (assault phase Operation Neptune), aiming to open a foothold in Nazi-occupied Western Europe.",
       "status": "confirmed",
       "sources": [
         "britannica-dday",
@@ -186,38 +177,48 @@
       ]
     },
     {
-      "id": "f-fortitude",
-      "claim": "Operation Fortitude was an Allied deception plan that encouraged German expectation of a landing in the Pas-de-Calais.",
+      "id": "f-occupation",
+      "claim": "Germany occupied much of Western Europe (France from 1940).",
       "status": "confirmed",
       "sources": [
-        "fortitude-source",
-        "britannica-fortitude"
-      ],
-      "note": "Corroborated by IWM, Britannica and English Heritage. Calais is shorthand for the Pas-de-Calais region."
+        "britannica-dday",
+        "nww2m-paris"
+      ]
     },
     {
-      "id": "f-weather",
-      "claim": "The landing was postponed from 5 to 6 June because of bad weather; Eisenhower confirmed the go-ahead on 5 June after a forecast of a temporary improvement.",
-      "status": "confirmed",
+      "id": "f-fleet",
+      "claim": "The Allied invasion fleet numbered nearly 7,000 vessels (ships and landing craft).",
+      "status": "disputed",
       "sources": [
-        "iwm-weather",
-        "nww2m-weather",
-        "natarchives-stagg"
+        "itv-numbers",
+        "cwgc-navy",
+        "iwm-sea"
       ],
-      "note": "Accounts differ in minor timing of the 4 June postponement; 'the evening of 4 June' is not asserted."
+      "note": "Counts range from ~4,100 landing vessels to 'nearly 7,000' for all vessels depending on what is counted. The submitted script's '5,000+ ships' could not be confirmed in any source found; screen text says 'NEARLY 7,000 VESSELS · counts vary by source'. Narration says only 'thousands of ships'."
     },
     {
-      "id": "f-airborne",
-      "claim": "More than 13,000 Allied paratroopers dropped behind enemy lines in the hours before the landings.",
-      "status": "confirmed",
+      "id": "f-air",
+      "claim": "Allied aircraft numbered roughly 11,000–12,000, flying ~14,000 sorties on D-Day.",
+      "status": "disputed",
       "sources": [
-        "history-dday-facts"
+        "canada-air",
+        "airuniv-airpower",
+        "iwm-air"
       ],
-      "note": "Reported as 'about 13,000'; additional glider-borne troops not counted."
+      "note": "The submitted script's '13,000 aircraft' could not be confirmed; sources give ~11,000–12,000 aircraft and 14,000+ sorties. Screen text says '11,000+ ALLIED AIRCRAFT · counts vary by source'."
     },
     {
       "id": "f-beaches",
-      "claim": "Landings took place on five beaches: Utah, Omaha (U.S.), Gold, Sword (British), Juno (Canadian).",
+      "claim": "Landings took place on five beaches: Utah, Omaha, Gold, Juno, Sword.",
+      "status": "confirmed",
+      "sources": [
+        "nww2m-dday",
+        "history-dday-facts"
+      ]
+    },
+    {
+      "id": "f-nations",
+      "claim": "American, British and Canadian forces landed (U.S.: Utah, Omaha; British: Gold, Sword; Canadian: Juno).",
       "status": "confirmed",
       "sources": [
         "nww2m-dday",
@@ -226,73 +227,60 @@
     },
     {
       "id": "f-troops",
-      "claim": "More than 156,000 Allied troops landed or dropped on 6 June.",
+      "claim": "About 156,000–160,000+ Allied troops landed or dropped on 6 June.",
       "status": "disputed",
       "sources": [
         "history-dday-facts",
         "cnn-fast-facts"
       ],
-      "note": "Sources give 156,000 (History.com) to 160,000+ (CNN). Narration says 'more than one hundred fifty thousand'; on-screen says '156,000+ ... sources vary'."
+      "note": "History.com: 156,000+; CNN: 160,000+. Script says 'nearly 160,000'; screen adds 'estimates vary: ~156,000 to 160,000+'."
     },
     {
       "id": "f-omaha",
-      "claim": "Omaha was the most heavily contested beach; troops were pinned down and held only a narrow foothold by evening.",
+      "claim": "Omaha saw the strongest resistance; U.S. landings began at H-Hour 06:30.",
       "status": "confirmed",
       "sources": [
         "nww2m-dday",
         "history-dday-facts"
-      ],
-      "note": "H-Hour at the U.S. beaches was 06:30."
+      ]
     },
     {
-      "id": "f-civilians",
-      "claim": "French civilians were affected: estimates of civilian deaths in the wider Battle of Normandy range from ~12,000 to ~20,000.",
-      "status": "disputed",
-      "sources": [
-        "britannica-casualties",
-        "warhistory-civilians"
-      ],
-      "note": "No civilian figure is shown on screen; narration mentions families only qualitatively."
-    },
-    {
-      "id": "f-allied-dead",
-      "claim": "At least 4,414 Allied dead on D-Day (4,441 per CWGC).",
+      "id": "f-foothold",
+      "claim": "By the end of 6 June the Allies had established a foothold in Normandy; the campaign continued for weeks.",
       "status": "confirmed",
       "sources": [
-        "history-casualties",
-        "cwgc-casualties"
-      ],
-      "note": "On-screen '≥ 4,400' with note of source variance."
+        "nww2m-dday",
+        "britannica-dday"
+      ]
     },
     {
-      "id": "f-german-losses",
-      "claim": "German losses on D-Day estimated at 4,000–9,000 killed, wounded or missing.",
-      "status": "estimate",
-      "sources": [
-        "history-casualties",
-        "cwgc-casualties"
-      ],
-      "note": "Presented explicitly as an estimate with a range."
-    },
-    {
-      "id": "f-paris",
-      "claim": "Paris was liberated on 25 August 1944.",
+      "id": "f-liberation",
+      "claim": "Allied forces advanced through France; Paris was liberated 25 August 1944.",
       "status": "confirmed",
       "sources": [
         "nww2m-paris",
         "britannica-dday"
       ],
-      "note": "Cross-checked: National WWII Museum and Britannica both give 25 August 1944 (German garrison surrendered next morning)."
+      "note": "The on-screen map arrow is illustrative, not a frontline map."
     },
     {
-      "id": "f-ve",
-      "claim": "Germany's surrender: signed 7 May 1945 at Reims, formalised 8 May in Berlin; VE Day is 8 May 1945. This is within a year of D-Day.",
+      "id": "f-people",
+      "claim": "Soldiers, families, civilians and communities were affected (civilian death estimates for the Battle of Normandy range widely, ~12,000–20,000).",
+      "status": "disputed",
+      "sources": [
+        "britannica-casualties",
+        "warhistory-civilians"
+      ],
+      "note": "No civilian figure is shown on screen; line is qualitative."
+    },
+    {
+      "id": "f-turning",
+      "claim": "The war in Europe continued until VE Day (8 May 1945; surrender signed 7 May at Reims, formalised 8 May in Berlin); D-Day was a turning point.",
       "status": "confirmed",
       "sources": [
         "natarchives-ve",
         "britannica-dday"
-      ],
-      "note": "Surrender date differs by ceremony (7 vs 8 May). On-screen text uses 'VE Day, 8 May 1945'."
+      ]
     }
   ]
 }

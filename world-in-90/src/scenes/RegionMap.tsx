@@ -5,7 +5,7 @@ import { ThreeCanvas } from "@remotion/three";
 import { Line } from "@react-three/drei";
 import { PLANE, makeRegion, regionTexture } from "../engine/geo";
 import { Arrow3D, CamRig, Dust, dotTex, Label, Pulse, Shaft } from "../components/three";
-import { MapNote, StatCounter, TitleBlock } from "../components/overlays";
+import { MapNote, StatCounter, TimelineRail, TitleBlock } from "../components/overlays";
 import { C, ease, easeOut, rng } from "../theme";
 
 const TONES: Record<string, string> = { us: C.us, uk: C.uk, ca: C.ca, primary: "#7fe3ff", deception: "#ffb04a" };
@@ -51,9 +51,9 @@ export const RegionMap: React.FC<{ props: any }> = ({ props }) => {
   const { durationInFrames: dur, width, height } = useVideoConfig();
   const p = frame / dur;
   const region = useMemo(() => makeRegion(props.center, props.halfWidthDeg), [props.center.lat, props.center.lon, props.halfWidthDeg]);
-  const tex = useMemo(() => regionTexture(props.center, props.halfWidthDeg, { night: props.night, dim: 1 }), [props]);
+  const tex = useMemo(() => regionTexture(props.center, props.halfWidthDeg, { night: props.night, dim: 1, highlight: props.highlight }), [props]);
   const el = lerp(90, 36, props.tilt ?? 0.7) * Math.PI / 180;
-  const D = lerp(props.dist ?? 15.5, (props.dist ?? 15.5) * 0.86, ease(p));
+  const D = lerp(props.distFrom ?? props.dist ?? 15.5, props.distTo ?? (props.dist ?? 15.5) * 0.86, ease(p));
   const camX = Math.sin(p * 1.4) * 0.25;
   const cam: [number, number, number] = [camX, D * Math.sin(el), D * Math.cos(el) + 0.001];
   const markerAppear = (d: number) => easeOut((p - d) / 0.08);
@@ -69,13 +69,13 @@ export const RegionMap: React.FC<{ props: any }> = ({ props }) => {
         <Dust frame={frame} count={220} box={[11, 4, 11]} center={[0, 1.8, 0]} size={0.045} opacity={props.night ? 0.35 : 0.3} />
         {(props.markers ?? []).map((m: any, i: number) => {
           const pos = region.toWorld(m.lat, m.lon, 0.02); const a = markerAppear(0.05 + i * 0.07);
-          return <group key={i}><Pulse position={pos} frame={frame + i * 11} size={0.32} appear={a} /><Label text={m.label} position={[pos[0], 0.35, pos[2] - 0.55]} height={0.42} opacity={a} /></group>;
+          return <group key={i}><Pulse position={pos} frame={frame + i * 11} size={0.32} appear={a} /><Label text={m.label} position={[pos[0] + (m.dx ?? 0), 0.35, pos[2] - 0.55 + (m.dz ?? 0)]} height={m.size ?? 0.42} opacity={a} /></group>;
         })}
         {(props.arrows ?? []).map((a: any, i: number) => {
           const from = region.toWorld(a.from.lat, a.from.lon, 0.05), to = region.toWorld(a.to.lat, a.to.lon, 0.05);
           const pr = ease((p - a.delay) / 0.3);
           const mid: [number, number, number] = [(from[0] + to[0]) / 2 + 0.3, 1.1, (from[2] + to[2]) / 2 - 0.4];
-          return <group key={i}><Arrow3D from={from} to={to} progress={pr} color={TONES[a.tone]} dashed={a.style === "dashed"} /><Label text={a.label} position={mid} height={0.4} color={TONES[a.tone]} opacity={pr > 0.5 ? 1 : 0} bg /></group>;
+          return <group key={i}><Arrow3D from={from} to={to} progress={pr} color={TONES[a.tone]} dashed={a.style === "dashed"} />{a.label && <Label text={a.label} position={mid} height={0.4} color={TONES[a.tone]} opacity={pr > 0.5 ? 1 : 0} bg />}</group>;
         })}
         {(props.zones ?? []).map((z: any, i: number) => {
           const pos = region.toWorld(z.lat, z.lon, 0.03); const a = markerAppear(z.delay * 0.7);
@@ -94,7 +94,8 @@ export const RegionMap: React.FC<{ props: any }> = ({ props }) => {
         {props.paradrop && <Paradrop frame={frame} p={p} region={region} cfg={props.paradrop} />}
         {props.night && <Shaft position={[0, 3, 0]} color="#8fb4ff" opacity={0.035} h={9} r={3} />}
       </ThreeCanvas>
-      <TitleBlock kicker={props.kicker} title={props.title} subtitle={props.subtitle} />
+      <TitleBlock kicker={props.kicker} title={props.title} subtitle={props.subtitle} titleSize={props.titleSize} />
+      {props.timeline && <TimelineRail events={props.timeline} top={props.timelineTop ?? 1000} />}
       {props.stat && <StatCounter {...props.stat} staticText={props.stat.static} top={560} />}
       <MapNote text={props.mapNote} />
     </AbsoluteFill>

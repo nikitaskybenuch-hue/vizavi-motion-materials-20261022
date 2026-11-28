@@ -5,7 +5,7 @@ import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { PLANE, landPoints, makeRegion, regionTexture } from "../engine/geo";
 import { CamRig, Dust, dotTex, Label, Rain, Shaft } from "../components/three";
-import { TimelineRail, TitleBlock } from "../components/overlays";
+import { StatCounter, TimelineRail, TitleBlock } from "../components/overlays";
 import { C, FONT_SANS, FONT_SERIF, SAFE, ease, easeOut, rng } from "../theme";
 
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -82,7 +82,7 @@ const Dawn: React.FC<{ frame: number; p: number }> = ({ frame, p }) => {
   }
   pos.needsUpdate = true; (geo.getAttribute("color") as THREE.BufferAttribute).needsUpdate = true; geo.computeVertexNormals();
   const sunY = lerp(0.4, 2.8, ease(p));
-  const craft = useMemo(() => { const r = rng(21); return Array.from({ length: 14 }, (_, i) => ({ x: (i % 7 - 3) * 1.5 + (r() - 0.5) * 0.6, z0: 9 + Math.floor(i / 7) * 1.8 + r() * 0.8, sp: 0.55 + r() * 0.25 })); }, []);
+  const craft = useMemo(() => { const r = rng(21); return Array.from({ length: 14 }, (_, i) => ({ x: (i % 7 - 3) * 1.5 + (r() - 0.5) * 0.6, z0: 2.8 + Math.floor(i / 7) * 1.0 + r() * 0.6, sp: 0.55 + r() * 0.25 })); }, []);
   return (
     <>
       <color attach="background" args={["#d2895a"]} />
@@ -94,8 +94,8 @@ const Dawn: React.FC<{ frame: number; p: number }> = ({ frame, p }) => {
       <mesh position={[0, sunY, -14.1]}><circleGeometry args={[4.2, 48]} /><meshBasicMaterial color="#ffb47a" transparent opacity={0.35} fog={false} depthWrite={false} /></mesh>
       <mesh geometry={geo} rotation-x={0}><meshLambertMaterial vertexColors flatShading /></mesh>
       {craft.map((c, i) => {
-        const z = Math.max(2.3, c.z0 - t * c.sp * 1.2 - p * 3);
-        return <mesh key={i} position={[c.x, 0.05 + Math.sin(t * 1.5 + i) * 0.02, z]}><boxGeometry args={[0.55, 0.14, 0.22]} /><meshLambertMaterial color="#1b242d" /></mesh>;
+        const z = Math.max(2.3, c.z0 - t * c.sp * 0.5 - p * 1.2);
+        return <mesh key={i} position={[c.x, 0.05 + Math.sin(t * 1.5 + i) * 0.02, z]}><boxGeometry args={[0.26, 0.07, 0.1]} /><meshLambertMaterial color="#1b242d" /></mesh>;
       })}
       <Dust frame={frame} count={260} box={[16, 2.2, 14]} center={[0, 0.9, 1]} color="#ffd9b8" size={0.06} opacity={0.4} speed={0.2} />
     </>
@@ -141,7 +141,8 @@ export const AtmosphereTimeline: React.FC<{ props: any }> = ({ props }) => {
         {mood === "dawn" && <Dawn frame={frame} p={p} />}
         {mood === "warm" && <Warm frame={frame} p={p} />}
       </ThreeCanvas>
-      <TitleBlock kicker={props.kicker} title={props.title} subtitle={props.subtitle} />
+      <TitleBlock kicker={props.kicker} title={props.title} subtitle={props.subtitle} titleSize={props.titleSize} />
+      {props.stat && <StatCounter {...props.stat} staticText={props.stat.static} top={props.stat.top ?? 520} />}
       {props.events && <TimelineRail events={props.events} top={mood === "dawn" ? 820 : 760} />}
       {props.lines && (
         <div style={{ position: "absolute", left: SAFE.left, right: SAFE.right, top: 780, fontFamily: FONT_SERIF, color: C.ink }}>

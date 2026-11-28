@@ -4,13 +4,13 @@ import { C, FONT_SANS, FONT_SERIF, SAFE, easeOut, clamp01 } from "../theme";
 import type { Resolved } from "../engine/types";
 
 /** Kicker + big title block (top of frame, inside safe zone) */
-export const TitleBlock: React.FC<{ kicker?: string; title?: string; subtitle?: string; delay?: number; big?: boolean; align?: "left" | "center" }> = ({ kicker, title, subtitle, delay = 6, big, align = "left" }) => {
+export const TitleBlock: React.FC<{ kicker?: string; title?: string; subtitle?: string; delay?: number; big?: boolean; align?: "left" | "center"; titleSize?: number }> = ({ kicker, title, subtitle, delay = 6, big, align = "left", titleSize }) => {
   const f = useCurrentFrame();
   const a = easeOut((f - delay) / 16), b = easeOut((f - delay - 6) / 18), c = easeOut((f - delay - 14) / 18);
   return (
     <div style={{ position: "absolute", top: SAFE.top + 70, left: SAFE.left, right: SAFE.right, textAlign: align, fontFamily: FONT_SANS }}>
       {kicker && <div style={{ fontSize: 30, letterSpacing: 9, fontWeight: 700, color: "#ffd08a", opacity: a, textShadow: "0 2px 16px #000, 0 0 3px #000", transform: `translateY(${(1 - a) * 14}px)` }}>{kicker}</div>}
-      {title && <div style={{ fontFamily: FONT_SERIF, fontWeight: 700, fontSize: big ? 190 : 92, lineHeight: 1.02, marginTop: 14, color: C.ink, opacity: b, letterSpacing: big ? 10 : 2, transform: `translateY(${(1 - b) * 22}px)`, textShadow: "0 6px 40px rgba(0,0,0,.7)" }}>{title}</div>}
+      {title && <div style={{ fontFamily: FONT_SERIF, fontWeight: 700, fontSize: titleSize ?? (big ? 190 : 92), lineHeight: 1.05, marginTop: 14, color: C.ink, opacity: b, letterSpacing: big ? 10 : 2, transform: `translateY(${(1 - b) * 22}px)`, textShadow: "0 6px 40px rgba(0,0,0,.7)" }}>{title}</div>}
       {subtitle && <div style={{ fontSize: big ? 46 : 34, marginTop: 14, color: C.dim, opacity: c, fontWeight: 500, letterSpacing: big ? 8 : 1 }}>{subtitle}</div>}
     </div>
   );
@@ -42,14 +42,14 @@ export const TimelineRail: React.FC<{ events: { date: string; label: string; at:
   );
 };
 
-export const StatCounter: React.FC<{ value: number; prefix?: string; label: string; tag?: string; delay?: number; top?: number; staticText?: boolean }> = ({ value, prefix = "", label, tag, delay = 10, top = 520, staticText }) => {
+export const StatCounter: React.FC<{ value: number; prefix?: string; label: string; tag?: string; delay?: number; top?: number; staticText?: boolean; size?: number }> = ({ value, prefix = "", label, tag, delay = 10, top = 520, staticText, size = 124 }) => {
   const f = useCurrentFrame();
   const a = easeOut((f - delay) / 18);
   const n = Math.round(value * easeOut((f - delay) / 70));
   const txt = staticText ? prefix : `${prefix}${n.toLocaleString("en-US")}`;
   return (
     <div style={{ position: "absolute", top, left: SAFE.left, right: SAFE.right, fontFamily: FONT_SANS, opacity: a, transform: `translateY(${(1 - a) * 18}px)` }}>
-      <div style={{ fontFamily: FONT_SERIF, fontSize: 124, fontWeight: 700, color: C.ink, textShadow: "0 6px 40px rgba(0,0,0,.8)", letterSpacing: 1 }}>{txt}</div>
+      <div style={{ fontFamily: FONT_SERIF, fontSize: size, fontWeight: 700, color: C.ink, textShadow: "0 6px 40px rgba(0,0,0,.8)", letterSpacing: 1 }}>{txt}</div>
       <div style={{ fontSize: 32, fontWeight: 700, letterSpacing: 6, color: C.amber, marginTop: 4 }}>{label}</div>
       {tag && <div style={{ display: "inline-block", marginTop: 14, fontSize: 24, padding: "6px 16px", border: "2px solid rgba(255,255,255,.35)", borderRadius: 40, color: C.dim, letterSpacing: 2, background: "rgba(0,0,0,.35)" }}>{tag}</div>}
     </div>

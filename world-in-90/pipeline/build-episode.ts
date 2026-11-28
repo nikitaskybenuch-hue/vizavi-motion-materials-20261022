@@ -86,7 +86,7 @@ scenes.forEach((sc: any) => sc.sfx.forEach((n: string, k: number) => sfxCues.pus
 const resolved = {
   meta: { ...ep.meta },
   totalFrames, timingSource, tempo, segments, scenes, captions,
-  endCard: { fromFrame: endFrom, durationFrames: END_SEC * fps, title: ep.endCard.title, tagline: ep.endCard.tagline, footer: ep.endCard.footer },
+  endCard: { fromFrame: endFrom, durationFrames: END_SEC * fps, title: ep.endCard.title, tagline: ep.endCard.tagline, footer: ep.endCard.footer, globe: ep.endCard.globe ?? true },
   sfxCues,
   hasNarration: !!timings?.narrationFile,
 };

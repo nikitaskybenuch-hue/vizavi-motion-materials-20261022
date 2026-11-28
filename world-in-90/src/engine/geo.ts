@@ -4,9 +4,11 @@ import { geoMercator, geoEquirectangular, geoPath, geoContains } from "d3-geo";
 // Natural Earth land (public domain) — coastlines only; modern political borders are deliberately NOT drawn
 import land50 from "world-atlas/land-50m.json";
 import land10 from "world-atlas/land-10m.json";
+import countries50 from "world-atlas/countries-50m.json";
 
 const l50: any = feature(land50 as any, (land50 as any).objects.land);
 const l10: any = feature(land10 as any, (land10 as any).objects.land);
+const ctry: any = feature(countries50 as any, (countries50 as any).objects.countries);
 const cache = new Map<string, any>();
 const memo = <T,>(k: string, f: () => T): T => { if (!cache.has(k)) cache.set(k, f()); return cache.get(k); };
 
@@ -25,9 +27,9 @@ export function makeRegion(center: { lat: number; lon: number }, halfWidthDeg: n
   return { proj, toWorld };
 }
 
-export type MapStyle = { night?: boolean; dim?: number };
+export type MapStyle = { night?: boolean; dim?: number; highlight?: string[] };
 export function regionTexture(center: { lat: number; lon: number }, halfWidthDeg: number, style: MapStyle = {}) {
-  return memo(`region:${center.lat},${center.lon},${halfWidthDeg},${style.night},${style.dim}`, () => {
+  return memo(`region:${center.lat},${center.lon},${halfWidthDeg},${style.night},${style.dim},${(style.highlight ?? []).join("|")}`, () => {
     const { proj } = makeRegion(center, halfWidthDeg);
     const cv = document.createElement("canvas");
     cv.width = cv.height = TEX;
@@ -54,6 +56,14 @@ export function regionTexture(center: { lat: number; lon: number }, halfWidthDeg
     land.addColorStop(0, style.night ? "#2a3828" : "#2c3629"); land.addColorStop(1, style.night ? "#202c20" : "#222b21");
     g.fillStyle = land; g.beginPath(); path(data); g.fill();
     g.lineWidth = 5; g.strokeStyle = "rgba(190,220,165,0.9)"; g.beginPath(); path(data); g.stroke();
+    if (style.highlight?.length) {
+      // tint selected countries (clipped to the detailed coastline so edges stay crisp)
+      const sel = ctry.features.filter((f: any) => style.highlight!.includes(f.properties.name));
+      g.save(); g.beginPath(); path(data); g.clip();
+      g.fillStyle = "rgba(242,177,90,0.30)"; g.beginPath(); sel.forEach((f: any) => path(f)); g.fill();
+      g.strokeStyle = "rgba(255,214,150,0.95)"; g.lineWidth = 7; g.beginPath(); sel.forEach((f: any) => path(f)); g.stroke();
+      g.restore();
+    }
     if (dim !== 1) { g.fillStyle = `rgba(0,0,0,${1 - dim})`; g.fillRect(0, 0, TEX, TEX); }
     const tex = new THREE.CanvasTexture(cv);
     tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;

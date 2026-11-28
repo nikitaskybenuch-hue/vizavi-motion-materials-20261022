@@ -1,203 +1,215 @@
 1
-00:00:00,980 --> 00:00:01,847
+00:00:00,980 --> 00:00:01,828
 June 6th,
 
 2
-00:00:01,847 --> 00:00:03,493
-1944. Before dawn,
+00:00:01,828 --> 00:00:03,693
+1944. Before sunrise,
 
 3
-00:00:03,493 --> 00:00:05,487
-the largest amphibious
+00:00:03,693 --> 00:00:05,304
+one of the largest
 
 4
-00:00:05,487 --> 00:00:07,827
-invasion in history begins
+00:00:05,304 --> 00:00:07,255
+military operations in
 
 5
-00:00:07,827 --> 00:00:09,213
-on the coast of
+00:00:07,255 --> 00:00:09,035
+history was about to
 
 6
-00:00:09,213 --> 00:00:10,430
-Normandy.
+00:00:09,035 --> 00:00:09,979
+begin.
 
 7
-00:00:10,580 --> 00:00:11,834
-For four years,
+00:00:10,114 --> 00:00:11,075
+After years of
 
 8
-00:00:11,834 --> 00:00:13,479
-Germany had occupied
+00:00:11,075 --> 00:00:12,805
+preparation, Allied forces
 
 9
-00:00:13,479 --> 00:00:14,733
-Western Europe.
+00:00:12,805 --> 00:00:14,022
+launched Operation
 
 10
-00:00:14,733 --> 00:00:16,691
-Operation Overlord aimed
+00:00:14,022 --> 00:00:15,303
+Overlord, aiming to
 
 11
-00:00:16,691 --> 00:00:18,530
-to break its hold.
+00:00:15,303 --> 00:00:16,841
+establish a foothold in
 
 12
-00:00:18,680 --> 00:00:20,114
-Operation Fortitude,
+00:00:16,841 --> 00:00:18,250
+Nazi-occupied Western
 
 13
-00:00:20,114 --> 00:00:21,616
-a deception campaign,
+00:00:18,250 --> 00:00:19,113
+Europe.
 
 14
-00:00:21,616 --> 00:00:23,186
-pointed Germany toward
+00:00:19,248 --> 00:00:20,984
+Thousands of ships and
 
 15
-00:00:23,186 --> 00:00:24,824
-Calais. The real target
+00:00:20,984 --> 00:00:22,719
+aircraft supported the
 
 16
-00:00:24,824 --> 00:00:26,130
-was Normandy.
+00:00:22,719 --> 00:00:24,380
+invasion. Its outcome
 
 17
-00:00:26,280 --> 00:00:28,689
-Storms delayed the landing
+00:00:24,380 --> 00:00:26,115
+would shape the future
 
 18
-00:00:28,689 --> 00:00:29,581
-by a day.
+00:00:26,115 --> 00:00:27,295
+of Europe.
 
 19
-00:00:29,581 --> 00:00:31,811
-Then a forecast promised
+00:00:27,431 --> 00:00:29,190
+Allied troops landed on
 
 20
-00:00:31,811 --> 00:00:32,614
-a break,
+00:00:29,190 --> 00:00:30,875
+five Normandy beaches:
 
 21
-00:00:32,614 --> 00:00:34,755
-and Eisenhower gave the
-
-22
-00:00:34,755 --> 00:00:35,730
-order.
-
-23
-00:00:35,880 --> 00:00:36,885
-In the night,
-
-24
-00:00:36,885 --> 00:00:38,536
-some thirteen thousand
-
-25
-00:00:38,536 --> 00:00:40,044
-paratroopers dropped
-
-26
-00:00:40,044 --> 00:00:41,830
-behind enemy lines.
-
-27
-00:00:41,980 --> 00:00:42,738
-At dawn,
-
-28
-00:00:42,738 --> 00:00:43,917
-five beaches:
-
-29
-00:00:43,917 --> 00:00:45,012
+00:00:30,875 --> 00:00:31,828
 Utah, Omaha,
 
-30
-00:00:45,012 --> 00:00:46,864
+22
+00:00:31,828 --> 00:00:33,440
 Gold, Juno and Sword.
 
+23
+00:00:33,440 --> 00:00:35,052
+American, British and
+
+24
+00:00:35,052 --> 00:00:37,381
+Canadian forces took part.
+
+25
+00:00:37,516 --> 00:00:39,454
+Nearly 160,000 Allied
+
+26
+00:00:39,454 --> 00:00:41,392
+troops arrived by sea
+
+27
+00:00:41,392 --> 00:00:42,184
+and air.
+
+28
+00:00:42,184 --> 00:00:43,770
+The landings were
+
+29
+00:00:43,770 --> 00:00:45,971
+difficult, especially at
+
+30
+00:00:45,971 --> 00:00:47,466
+Omaha Beach.
+
 31
-00:00:46,864 --> 00:00:48,801
-Over one hundred fifty
+00:00:47,602 --> 00:00:48,741
+By nightfall,
 
 32
-00:00:48,801 --> 00:00:50,738
-thousand troops landed
+00:00:48,741 --> 00:00:50,205
+the Allies held a
 
 33
-00:00:50,738 --> 00:00:51,930
-that day.
+00:00:50,205 --> 00:00:51,995
+foothold in Normandy.
 
 34
-00:00:52,080 --> 00:00:54,127
-Omaha was the hardest.
+00:00:51,995 --> 00:00:53,378
+The invasion had
 
 35
-00:00:54,127 --> 00:00:56,353
-Heavy fire pinned troops
+00:00:53,378 --> 00:00:54,924
+succeeded, but the
 
 36
-00:00:56,353 --> 00:00:58,222
-down, but by evening
+00:00:54,924 --> 00:00:56,714
+campaign was far from
 
 37
-00:00:58,222 --> 00:01:00,530
-they held a foothold.
+00:00:56,714 --> 00:00:57,552
+over.
 
 38
-00:01:00,680 --> 00:01:02,685
-Behind the numbers were
+00:00:57,687 --> 00:00:59,158
+In the months that
 
 39
-00:01:02,685 --> 00:01:04,022
-young soldiers,
+00:00:59,158 --> 00:01:01,017
+followed, Allied forces
 
 40
-00:01:04,022 --> 00:01:06,277
-and French families caught
+00:01:01,017 --> 00:01:03,107
+pushed deeper into France,
 
 41
-00:01:06,277 --> 00:01:07,630
-in the war.
+00:01:03,107 --> 00:01:04,655
+opening the road to
 
 42
-00:01:07,780 --> 00:01:09,886
-Over four thousand Allied
+00:01:04,655 --> 00:01:06,668
+the liberation of Western
 
 43
-00:01:09,886 --> 00:01:11,506
-dead are confirmed.
+00:01:06,668 --> 00:01:07,638
+Europe.
 
 44
-00:01:11,506 --> 00:01:12,964
-German losses are
+00:01:07,773 --> 00:01:09,390
+Behind every number were
 
 45
-00:01:12,964 --> 00:01:14,665
-estimated at four to
+00:01:09,390 --> 00:01:10,231
+real people:
 
 46
-00:01:14,665 --> 00:01:16,230
-nine thousand.
+00:01:10,231 --> 00:01:11,525
+soldiers, families,
 
 47
-00:01:16,380 --> 00:01:18,389
-Paris was liberated on
+00:01:11,525 --> 00:01:13,271
+civilians, and communities
 
 48
-00:01:18,389 --> 00:01:20,224
-August twenty-fifth.
+00:01:13,271 --> 00:01:14,888
+whose lives were changed
 
 49
-00:01:20,224 --> 00:01:21,534
-Within a year,
+00:01:14,888 --> 00:01:15,820
+forever.
 
 50
-00:01:21,534 --> 00:01:23,106
-the war in Europe
+00:01:15,956 --> 00:01:17,760
+D-Day was not the
 
 51
-00:01:23,106 --> 00:01:23,980
-was over.
+00:01:17,760 --> 00:01:19,365
+end of the war.
+
+52
+00:01:19,365 --> 00:01:21,069
+It was a turning
+
+53
+00:01:21,069 --> 00:01:22,974
+point in the fight
+
+54
+00:01:22,974 --> 00:01:25,080
+for Europe's future.

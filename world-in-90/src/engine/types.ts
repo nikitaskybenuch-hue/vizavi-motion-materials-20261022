@@ -21,7 +21,7 @@ export type Resolved = {
   segments: Segment[];
   scenes: ResolvedScene[];
   captions: CaptionChunk[];
-  endCard: { fromFrame: number; durationFrames: number; title: string; tagline: string; footer: string };
+  endCard: { fromFrame: number; durationFrames: number; title: string; tagline: string; footer: string; globe?: boolean };
   sfxCues: { t: number; name: string }[];
   hasNarration: boolean;
 };
