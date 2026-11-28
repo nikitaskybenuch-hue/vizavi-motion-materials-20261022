@@ -90,12 +90,12 @@ const Dawn: React.FC<{ frame: number; p: number }> = ({ frame, p }) => {
       <ambientLight intensity={0.75} color="#ffd9b0" />
       <directionalLight position={[2, 4, -8]} intensity={2.4} color="#ffb784" />
       <CamRig pos={[Math.sin(p * 2) * 0.6, 2.3, 9.2 - p * 1.6]} target={[0, 0.7, -2.5]} />
-      <mesh position={[0, sunY, -14]}><circleGeometry args={[1.4, 48]} /><meshBasicMaterial color="#fff0cf" fog={false} /></mesh>
-      <mesh position={[0, sunY, -14.1]}><circleGeometry args={[4.2, 48]} /><meshBasicMaterial color="#ffb47a" transparent opacity={0.35} fog={false} depthWrite={false} /></mesh>
+      <mesh position={[3.2, sunY, -14]}><circleGeometry args={[1.0, 48]} /><meshBasicMaterial color="#fff0cf" fog={false} /></mesh>
+      <mesh position={[3.2, sunY, -14.1]}><circleGeometry args={[2.6, 48]} /><meshBasicMaterial color="#ffb47a" transparent opacity={0.22} fog={false} depthWrite={false} /></mesh>
       <mesh geometry={geo} rotation-x={0}><meshLambertMaterial vertexColors flatShading /></mesh>
       {craft.map((c, i) => {
         const z = Math.max(2.3, c.z0 - t * c.sp * 0.5 - p * 1.2);
-        return <mesh key={i} position={[c.x, 0.05 + Math.sin(t * 1.5 + i) * 0.02, z]}><boxGeometry args={[0.26, 0.07, 0.1]} /><meshLambertMaterial color="#1b242d" /></mesh>;
+        return <mesh key={i} position={[c.x, 0.05 + Math.sin(t * 1.5 + i) * 0.02, z]}><boxGeometry args={[0.16, 0.05, 0.07]} /><meshLambertMaterial color="#26343f" /></mesh>;
       })}
       <Dust frame={frame} count={260} box={[16, 2.2, 14]} center={[0, 0.9, 1]} color="#ffd9b8" size={0.06} opacity={0.4} speed={0.2} />
     </>

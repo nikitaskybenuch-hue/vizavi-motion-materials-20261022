@@ -15,7 +15,7 @@ const FadeWrap: React.FC<{ children: React.ReactNode; dur: number; first?: boole
   return <AbsoluteFill style={{ opacity: Math.min(inA, outA), transform: `scale(${scale})` }}>{children}</AbsoluteFill>;
 };
 
-export const Episode: React.FC<{ resolved: Resolved; audioFile?: string; thumb?: { line1: string; line2: string } }> = ({ resolved: r, audioFile, thumb }) => {
+export const Episode: React.FC<{ resolved: Resolved; audioFile?: string; thumb?: { line1: string; line2: string }; captions?: boolean }> = ({ resolved: r, audioFile, thumb, captions = true }) => {
   const { fps } = useVideoConfig();
   return (
     <AbsoluteFill style={{ background: "#03060b" }}>
@@ -35,7 +35,7 @@ export const Episode: React.FC<{ resolved: Resolved; audioFile?: string; thumb?:
       </Sequence>
       <Post />
       {!thumb && <Hud r={r} />}
-      {!thumb && <Captions r={r} />}
+      {!thumb && captions && <Captions r={r} />}
       {thumb && (
         <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.2), rgba(0,0,0,0) 35%, rgba(0,0,0,.75) 100%)" }}>
           <div style={{ position: "absolute", left: 70, right: 140, bottom: 330, fontFamily: '"Bitstream Charter","DejaVu Serif",serif', color: "#f2efe6", textShadow: "0 8px 60px #000" }}>
